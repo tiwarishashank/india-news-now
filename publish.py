@@ -20,6 +20,9 @@ DESC=("Daily India news in a few minutes, every morning. India News Today is a q
       "Nisha is an AI-voiced newsreader; stories are researched and checked by an AI assistant from reputable Indian news outlets.")
 ORD=["","first","second","third","fourth","fifth","sixth","seventh","eighth","ninth","tenth","eleventh","twelfth","thirteenth","fourteenth","fifteenth","sixteenth","seventeenth","eighteenth","nineteenth","twentieth","twenty-first","twenty-second","twenty-third","twenty-fourth","twenty-fifth","twenty-sixth","twenty-seventh","twenty-eighth","twenty-ninth","thirtieth","thirty-first"]
 MONTHS={"jan":"January","feb":"February","mar":"March","apr":"April","may":"May","jun":"June","jul":"July","aug":"August","sep":"September","sept":"September","oct":"October","nov":"November","dec":"December"}
+def smooth_title_pauses(t):
+    """Drop the colon in 'Ramayana: Part One' so the voice does not pause between the title and Part."""
+    return re.sub(r'\bRamayana:\s+(?=Part\b)', 'Ramayana ', t, flags=re.I)
 def speak_dates(t):
     """Spell dates out for the voice: 'Oct. 20' / 'October 20th' -> 'October twentieth' (avoids the voice reading '20.' as a decimal)."""
     pat=r"\b(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sept?(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?\s+(\d{1,2})(?:st|nd|rd|th)?\b"
@@ -146,7 +149,7 @@ def main():
     text=open(a.script,encoding="utf-8").read()
     paras=[re.sub(r"\s+"," ",p).strip() for p in re.split(r"\n\s*\n",text) if p.strip()]
     if len(paras)<=1: paras=[l.strip() for l in text.splitlines() if l.strip()]
-    paras=[speak_dates(p) for p in paras]
+    paras=[smooth_title_pauses(speak_dates(p)) for p in paras]
     os.makedirs(f"{REPO}/episodes",exist_ok=True); os.makedirs(f"{REPO}/scripts",exist_ok=True)
     mp3=f"{REPO}/episodes/{date}.mp3"
     with tempfile.TemporaryDirectory() as td:
