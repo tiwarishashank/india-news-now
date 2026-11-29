@@ -8,7 +8,7 @@
   <itunes:summary>Daily India news in a few minutes, every morning. India News Today is a quick news briefing on Indian politics, the economy, Sensex and Nifty markets, the rupee, Bollywood and entertainment, and cricket, made for busy listeners in India and the Indian diaspora in the US, UK, Canada and around the world. New episode daily. Nisha is an AI-voiced newsreader; stories are researched and checked by an AI assistant from reputable Indian news outlets.</itunes:summary>
   <language>en</language>
   <copyright>© 2026 Shashank Tiwari</copyright>
-  <lastBuildDate>Sun, 29 Nov 2026 18:50:46 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 18:52:25 +0000</lastBuildDate>
   <itunes:author>India News Today</itunes:author>
   <itunes:owner><itunes:name>India News Today</itunes:name><itunes:email>shashank.iitb@gmail.com</itunes:email></itunes:owner>
   <itunes:image href="https://tiwarishashank.github.io/india-news-now/cover-navy.jpg"/>
@@ -16,6 +16,17 @@
   <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Stalin rejects INDIA bloc on delimitation, Ramayana passes Dhurandhar 2 | Sun, Nov 29</title>
+    <description>The opposition&#x27;s last-minute push to stop the delimitation bill has failed in Chennai. Sonia Gandhi, Rahul Gandhi, Mallikarjun Kharge and other INDIA bloc leaders met D M K chief M K Stalin on Sunday, but he stood by his party&#x27;s support for the bill. Stalin told P T I, &quot;if the Delimitation Bill is defeated, Tamil Nadu will lose even the minimal protection it has.&quot; Congress leaders then headed to M…</description>
+    <itunes:summary>The opposition&#x27;s last-minute push to stop the delimitation bill has failed in Chennai. Sonia Gandhi, Rahul Gandhi, Mallikarjun Kharge and other INDIA bloc leaders met D M K chief M K Stalin on Sunday, but he stood by his party&#x27;s support for the bill. Stalin told P T I, &quot;if the Delimitation Bill is defeated, Tamil Nadu will lose even the minimal protection it has.&quot; Congress leaders then headed to M…</itunes:summary>
+    <guid isPermaLink="false">india-news-now-2026-11-29</guid>
+    <pubDate>Sun, 29 Nov 2026 06:47:00 -0800</pubDate>
+    <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-29.mp3" length="2857630" type="audio/mpeg"/>
+    <itunes:duration>00:03:58</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>DMK backs delimitation bill, Ramayana tops 1,000 crore | Sat, Nov 28</title>
     <description>The battle lines are drawn ahead of Monday&#x27;s special sitting of Parliament on delimitation. The government&#x27;s bill would raise Lok Sabha seats by fifty percent in every state and Union territory, with an overall ceiling of eight hundred and fifty, to bring in reservation for women. On Saturday, Union minister Arjun Ram Meghwal shared a map showing the House growing from five hundred and forty-three…</description>
