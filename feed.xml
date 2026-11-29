@@ -8,7 +8,7 @@
   <itunes:summary>Daily India news in a few minutes, every morning. India News Today is a quick news briefing on Indian politics, the economy, Sensex and Nifty markets, the rupee, Bollywood and entertainment, and cricket, made for busy listeners in India and the Indian diaspora in the US, UK, Canada and around the world. New episode daily. Nisha is an AI-voiced newsreader; stories are researched and checked by an AI assistant from reputable Indian news outlets.</itunes:summary>
   <language>en</language>
   <copyright>© 2026 Shashank Tiwari</copyright>
-  <lastBuildDate>Fri, 27 Nov 2026 14:50:01 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 18:50:46 +0000</lastBuildDate>
   <itunes:author>India News Today</itunes:author>
   <itunes:owner><itunes:name>India News Today</itunes:name><itunes:email>shashank.iitb@gmail.com</itunes:email></itunes:owner>
   <itunes:image href="https://tiwarishashank.github.io/india-news-now/cover-navy.jpg"/>
@@ -16,6 +16,17 @@
   <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>DMK backs delimitation bill, Ramayana tops 1,000 crore | Sat, Nov 28</title>
+    <description>The battle lines are drawn ahead of Monday&#x27;s special sitting of Parliament on delimitation. The government&#x27;s bill would raise Lok Sabha seats by fifty percent in every state and Union territory, with an overall ceiling of eight hundred and fifty, to bring in reservation for women. On Saturday, Union minister Arjun Ram Meghwal shared a map showing the House growing from five hundred and forty-three…</description>
+    <itunes:summary>The battle lines are drawn ahead of Monday&#x27;s special sitting of Parliament on delimitation. The government&#x27;s bill would raise Lok Sabha seats by fifty percent in every state and Union territory, with an overall ceiling of eight hundred and fifty, to bring in reservation for women. On Saturday, Union minister Arjun Ram Meghwal shared a map showing the House growing from five hundred and forty-three…</itunes:summary>
+    <guid isPermaLink="false">india-news-now-2026-11-28</guid>
+    <pubDate>Sat, 28 Nov 2026 06:47:00 -0800</pubDate>
+    <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-28.mp3" length="2465480" type="audio/mpeg"/>
+    <itunes:duration>00:03:25</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Cabinet Clears Lok Sabha Seat Expansion Bill; Sensex Falls 989 Points | Fri, Nov 27</title>
     <description>The Union Cabinet has approved a fresh Constitution amendment bill that would raise the number of Lok Sabha seats by fifty percent in every state, while freezing each state&#x27;s current share of seats until twenty fifty-one. The bill is tied to bringing in thirty-three percent reservation for women in Parliament and state legislatures. It comes after a similar bill was defeated in the Lok Sabha in Ap…</description>
