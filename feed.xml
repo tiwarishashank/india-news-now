@@ -8,7 +8,7 @@
   <itunes:summary>Daily India news in a few minutes, every morning. India News Today is a quick news briefing on Indian politics, the economy, Sensex and Nifty markets, the rupee, Bollywood and entertainment, and cricket, made for busy listeners in India and the Indian diaspora in the US, UK, Canada and around the world. New episode daily. Nisha is an AI-voiced newsreader; stories are researched and checked by an AI assistant from reputable Indian news outlets.</itunes:summary>
   <language>en</language>
   <copyright>© 2026 Shashank Tiwari</copyright>
-  <lastBuildDate>Mon, 30 Nov 2026 16:38:21 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 14:54:53 +0000</lastBuildDate>
   <itunes:author>India News Today</itunes:author>
   <itunes:owner><itunes:name>India News Today</itunes:name><itunes:email>shashank.iitb@gmail.com</itunes:email></itunes:owner>
   <itunes:image href="https://tiwarishashank.github.io/india-news-now/cover-navy.jpg"/>
@@ -16,6 +16,17 @@
   <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Lok Sabha passes delimitation bill, Sensex falls, Gukesh loses again | Tue, Dec 1</title>
+    <description>The Lok Sabha has passed the government&#x27;s delimitation package. The Constitution amendment bill won the required two-thirds majority, with three hundred and sixty-three members voting in favour and one hundred and sixty-six against, with one abstention. The bills would raise the Lok Sabha&#x27;s maximum strength from five hundred and forty-three to eight hundred and fifty seats, expand every state&#x27;s sh…</description>
+    <itunes:summary>The Lok Sabha has passed the government&#x27;s delimitation package. The Constitution amendment bill won the required two-thirds majority, with three hundred and sixty-three members voting in favour and one hundred and sixty-six against, with one abstention. The bills would raise the Lok Sabha&#x27;s maximum strength from five hundred and forty-three to eight hundred and fifty seats, expand every state&#x27;s sh…</itunes:summary>
+    <guid isPermaLink="false">india-news-now-2026-12-01</guid>
+    <pubDate>Tue, 01 Dec 2026 06:47:00 -0800</pubDate>
+    <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-12-01.mp3" length="2745722" type="audio/mpeg"/>
+    <itunes:duration>00:03:49</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>India GDP grows 7.9%, Sensex jumps, delimitation bill debated | Mon, Nov 30</title>
     <description>Parliament&#x27;s special session on delimitation is under way. Law minister Arjun Ram Meghwal reintroduced three bills in the Lok Sabha amid protests and slogans from opposition members, after the House withdrew the versions defeated in April. The package would allow delimitation based on the twenty eleven Census, raise the maximum strength of the Lok Sabha from five hundred and fifty to eight hundred…</description>
