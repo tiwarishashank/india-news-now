@@ -12,3 +12,5 @@ cd /workspace/india-news-now && AZURE_SPEECH_KEY=... python3 publish.py /path/to
 ```
 
 `--date` defaults to today (America/Los_Angeles). Re-running for the same date replaces that episode. Voice: en-IN-Aarti:DragonHDLatestNeural (Azure, westus2). The last 60 episodes are kept; older MP3s are deleted. `--no-push` builds without git push.
+
+Episodes should end with the fixed sign-off, "Follow the show so you never miss your daily India briefing. That's India News Today. I'm Nisha." so publish.py can append the pre-recorded take in signoff.mp3.

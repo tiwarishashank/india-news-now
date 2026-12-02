@@ -86,7 +86,7 @@ def duration(p):
     return float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",p]).strip())
 JINGLE=os.path.join(REPO,"jingle.mp3")
 SIGNOFF=os.path.join(REPO,"signoff.mp3")
-SIGNOFF_TEXT="That's India News Today. I'm Nisha."
+SIGNOFF_TEXT="Follow the show so you never miss your daily India briefing. That's India News Today. I'm Nisha."
 OVERLAP=0.3
 OUTRO_GAP=0.6
 MAX_SEC=238
@@ -163,12 +163,13 @@ def main():
     mp3=f"{REPO}/episodes/{date}.mp3"
     with tempfile.TemporaryDirectory() as td:
         parts=[]
-        # The closing line uses a fixed pre-approved take (signoff.mp3) with a falling, statement-like ending,
+        # The closing lines use a fixed pre-approved take (signoff.mp3) with a falling, statement-like ending,
         # because the HD voice sometimes reads "I'm Nisha." with a rising, question-like tone.
+        # Current take, approved Dec 1, 2026, is SIGNOFF_TEXT.
         speak=paras
         use_signoff=os.path.exists(SIGNOFF) and paras and re.sub(r"[^a-z]","",paras[-1].lower()).endswith(re.sub(r"[^a-z]","",SIGNOFF_TEXT.lower()))
         if use_signoff:
-            last=paras[-1]; idx=last.lower().rfind("that's india news today")
+            last=paras[-1]; idx=last.lower().rfind(SIGNOFF_TEXT.lower().split(".")[0])
             rest=last[:idx].strip() if idx>0 else ""
             speak=paras[:-1]+([rest] if rest else [])
         for i,c in enumerate(chunks(speak)):
