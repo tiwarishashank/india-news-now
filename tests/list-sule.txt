@@ -1,0 +1,8 @@
+file 'n-sule-A.wav'
+file 'gap.wav'
+file 'n-sule-B.wav'
+file 'gap.wav'
+file 'n-sule-C.wav'
+file 'gap.wav'
+file 'n-sule-C2.wav'
+file 'gap.wav'

@@ -8,7 +8,7 @@
   <itunes:summary>Daily India news in a few minutes, every morning. India News Today is a quick news briefing on Indian politics, the economy, Sensex and Nifty markets, the rupee, Bollywood and entertainment, and cricket, made for busy listeners in India and the Indian diaspora in the US, UK, Canada and around the world. New episode daily. Nisha is an AI-voiced newsreader; stories are researched and checked by an AI assistant from reputable Indian news outlets.</itunes:summary>
   <language>en</language>
   <copyright>© 2026 Shashank Tiwari</copyright>
-  <lastBuildDate>Thu, 03 Dec 2026 14:53:46 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 14:52:18 +0000</lastBuildDate>
   <itunes:author>India News Today</itunes:author>
   <itunes:owner><itunes:name>India News Today</itunes:name><itunes:email>shashank.iitb@gmail.com</itunes:email></itunes:owner>
   <itunes:image href="https://tiwarishashank.github.io/india-news-now/cover-navy.jpg"/>
@@ -16,6 +16,17 @@
   <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>RBI hikes repo rate to 6%, Amarinder Singh rejoins Congress | Fri, Dec 4</title>
+    <description>The Reserve Bank of India has raised interest rates by a larger than expected half a percentage point. The repo rate now stands at six percent, its second increase since October. Most economists had expected a quarter-point move. Governor Sanjay Malhotra said inflation has crossed the upper tolerance limit of six percent and that price pressures are becoming more entrenched and broad-based. The ce…</description>
+    <itunes:summary>The Reserve Bank of India has raised interest rates by a larger than expected half a percentage point. The repo rate now stands at six percent, its second increase since October. Most economists had expected a quarter-point move. Governor Sanjay Malhotra said inflation has crossed the upper tolerance limit of six percent and that price pressures are becoming more entrenched and broad-based. The ce…</itunes:summary>
+    <guid isPermaLink="false">india-news-now-2026-12-04</guid>
+    <pubDate>Fri, 04 Dec 2026 06:47:00 -0800</pubDate>
+    <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-12-04.mp3" length="2504350" type="audio/mpeg"/>
+    <itunes:duration>00:03:29</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Parliament passes delimitation, women&#x27;s quota bills; Tata Sons listing | Thu, Dec 3</title>
     <description>Parliament has passed the government&#x27;s delimitation and women&#x27;s reservation package. The Rajya Sabha cleared the Constitution amendment bill by one hundred and seventy-seven votes to sixty-five, with no abstentions, two days after the Lok Sabha approved it. The other two bills passed by voice vote. The changes would expand the Lok Sabha and state assemblies by fifty percent, keep each state&#x27;s rela…</description>
