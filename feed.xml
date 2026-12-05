@@ -8,7 +8,7 @@
   <itunes:summary>Daily India news in a few minutes, every morning. India News Today is a quick news briefing on Indian politics, the economy, Sensex and Nifty markets, the rupee, Bollywood and entertainment, and cricket, made for busy listeners in India and the Indian diaspora in the US, UK, Canada and around the world. New episode daily. Nisha is an AI-voiced newsreader; stories are researched and checked by an AI assistant from reputable Indian news outlets.</itunes:summary>
   <language>en</language>
   <copyright>© 2026 Shashank Tiwari</copyright>
-  <lastBuildDate>Fri, 04 Dec 2026 14:52:18 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 14:58:49 +0000</lastBuildDate>
   <itunes:author>India News Today</itunes:author>
   <itunes:owner><itunes:name>India News Today</itunes:name><itunes:email>shashank.iitb@gmail.com</itunes:email></itunes:owner>
   <itunes:image href="https://tiwarishashank.github.io/india-news-now/cover-navy.jpg"/>
@@ -16,6 +16,17 @@
   <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Indian tanker attacked off UAE, Kharge, Salman Khan&#x27;s Maatrubhumi | Sat, Dec 5</title>
+    <description>Another tanker with an Indian crew has come under attack in the Gulf. The Indian-flagged crude oil tanker Desh Viraat was hit by an unknown projectile on Saturday at the Fujairah anchorage in the United Arab Emirates. Shipping Minister Sarbananda Sonowal says all thirty-three Indian seafarers on board are safe and accounted for, with no injuries. It is the third vessel with Indian crew to be hit i…</description>
+    <itunes:summary>Another tanker with an Indian crew has come under attack in the Gulf. The Indian-flagged crude oil tanker Desh Viraat was hit by an unknown projectile on Saturday at the Fujairah anchorage in the United Arab Emirates. Shipping Minister Sarbananda Sonowal says all thirty-three Indian seafarers on board are safe and accounted for, with no injuries. It is the third vessel with Indian crew to be hit i…</itunes:summary>
+    <guid isPermaLink="false">india-news-now-2026-12-05</guid>
+    <pubDate>Sat, 05 Dec 2026 06:47:00 -0800</pubDate>
+    <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-12-05.mp3" length="2621275" type="audio/mpeg"/>
+    <itunes:duration>00:03:38</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>RBI hikes repo rate to 6%, Amarinder Singh rejoins Congress | Fri, Dec 4</title>
     <description>The Reserve Bank of India has raised interest rates by a larger than expected half a percentage point. The repo rate now stands at six percent, its second increase since October. Most economists had expected a quarter-point move. Governor Sanjay Malhotra said inflation has crossed the upper tolerance limit of six percent and that price pressures are becoming more entrenched and broad-based. The ce…</description>
