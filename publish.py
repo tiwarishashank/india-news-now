@@ -13,7 +13,7 @@ VOICE="en-IN-Aarti:DragonHDLatestNeural"
 FEED_LANGUAGE="en"
 # ---- CONFIG: speaking speed. 1.00 = natural pace (current default), 1.10 = 10% faster. Applied with ffmpeg atempo (no pitch shift)
 # ---- to the spoken part only (not the jingle or the fixed sign-off take). SSML <prosody rate> is not used: Dragon HD only partly honors it.
-SPEED=1.00
+SPEED=1.10
 KEEP=60
 TITLE="India News Today"
 AUTHOR="India News Today"
