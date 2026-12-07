@@ -8,8 +8,9 @@
   <itunes:summary>Daily India news in a few minutes, every morning. India News Today is a quick news briefing on Indian politics, the economy, Sensex and Nifty markets, the rupee, Bollywood and entertainment, and cricket, made for busy listeners in India and the Indian diaspora in the US, UK, Canada and around the world. New episode daily. Nisha is an AI-voiced newsreader; stories are researched and checked by an AI assistant from reputable Indian news outlets. Narration is AI-generated using Microsoft Azure text-to-speech.</itunes:summary>
   <language>en</language>
   <copyright>© 2026 Shashank Tiwari</copyright>
-  <lastBuildDate>Mon, 07 Dec 2026 01:21:42 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 01:30:56 +0000</lastBuildDate>
   <itunes:author>India News Today</itunes:author>
+  <managingEditor>shashank.iitb@gmail.com (India News Today)</managingEditor>
   <itunes:owner><itunes:name>India News Today</itunes:name><itunes:email>shashank.iitb@gmail.com</itunes:email></itunes:owner>
   <itunes:image href="https://tiwarishashank.github.io/india-news-now/cover-navy.jpg"/>
   <image><url>https://tiwarishashank.github.io/india-news-now/cover-navy.jpg</url><title>India News Today</title><link>https://tiwarishashank.github.io/india-news-now/</link></image>
@@ -19,9 +20,11 @@
   <!-- Synthetic voice: Nisha (Microsoft Azure text-to-speech, en-IN-Aarti DragonHD). -->
   <item>
     <title>Congress sweeps Ladakh council polls, Modi thanks DMK in Madurai | Sun, Dec 6</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-12-06.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-12-06.html</link>
     <description>The Congress has won big in Ladakh&#x27;s first hill council elections since the region became a Union Territory in twenty nineteen. Counting is complete for all ninety-seven contested seats across eight new councils. The Congress won fifty, independents twenty-three, the B J P twenty, and the National Conference four. The Congress took clear majorities in Leh, Changthang, Sham and Drass, independents …</description>
     <itunes:summary>The Congress has won big in Ladakh&#x27;s first hill council elections since the region became a Union Territory in twenty nineteen. Counting is complete for all ninety-seven contested seats across eight new councils. The Congress won fifty, independents twenty-three, the B J P twenty, and the National Conference four. The Congress took clear majorities in Leh, Changthang, Sham and Drass, independents …</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-12-06</guid>
     <pubDate>Sun, 06 Dec 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-12-06.mp3" length="2572373" type="audio/mpeg"/>
@@ -32,9 +35,11 @@
   </item>
   <item>
     <title>Indian tanker attacked off UAE, Kharge, Salman Khan&#x27;s Maatrubhumi | Sat, Dec 5</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-12-05.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-12-05.html</link>
     <description>Another tanker with an Indian crew has come under attack in the Gulf. The Indian-flagged crude oil tanker Desh Viraat was hit by an unknown projectile on Saturday at the Fujairah anchorage in the United Arab Emirates. Shipping Minister Sarbananda Sonowal says all thirty-three Indian seafarers on board are safe and accounted for, with no injuries. It is the third vessel with Indian crew to be hit i…</description>
     <itunes:summary>Another tanker with an Indian crew has come under attack in the Gulf. The Indian-flagged crude oil tanker Desh Viraat was hit by an unknown projectile on Saturday at the Fujairah anchorage in the United Arab Emirates. Shipping Minister Sarbananda Sonowal says all thirty-three Indian seafarers on board are safe and accounted for, with no injuries. It is the third vessel with Indian crew to be hit i…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-12-05</guid>
     <pubDate>Sat, 05 Dec 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-12-05.mp3" length="2621275" type="audio/mpeg"/>
@@ -45,9 +50,11 @@
   </item>
   <item>
     <title>RBI hikes repo rate to 6%, Amarinder Singh rejoins Congress | Fri, Dec 4</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-12-04.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-12-04.html</link>
     <description>The Reserve Bank of India has raised interest rates by a larger than expected half a percentage point. The repo rate now stands at six percent, its second increase since October. Most economists had expected a quarter-point move. Governor Sanjay Malhotra said inflation has crossed the upper tolerance limit of six percent and that price pressures are becoming more entrenched and broad-based. The ce…</description>
     <itunes:summary>The Reserve Bank of India has raised interest rates by a larger than expected half a percentage point. The repo rate now stands at six percent, its second increase since October. Most economists had expected a quarter-point move. Governor Sanjay Malhotra said inflation has crossed the upper tolerance limit of six percent and that price pressures are becoming more entrenched and broad-based. The ce…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-12-04</guid>
     <pubDate>Fri, 04 Dec 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-12-04.mp3" length="2504350" type="audio/mpeg"/>
@@ -58,9 +65,11 @@
   </item>
   <item>
     <title>Parliament passes delimitation, women&#x27;s quota bills; Tata Sons listing | Thu, Dec 3</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-12-03.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-12-03.html</link>
     <description>Parliament has passed the government&#x27;s delimitation and women&#x27;s reservation package. The Rajya Sabha cleared the Constitution amendment bill by one hundred and seventy-seven votes to sixty-five, with no abstentions, two days after the Lok Sabha approved it. The other two bills passed by voice vote. The changes would expand the Lok Sabha and state assemblies by fifty percent, keep each state&#x27;s rela…</description>
     <itunes:summary>Parliament has passed the government&#x27;s delimitation and women&#x27;s reservation package. The Rajya Sabha cleared the Constitution amendment bill by one hundred and seventy-seven votes to sixty-five, with no abstentions, two days after the Lok Sabha approved it. The other two bills passed by voice vote. The changes would expand the Lok Sabha and state assemblies by fifty percent, keep each state&#x27;s rela…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-12-03</guid>
     <pubDate>Thu, 03 Dec 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-12-03.mp3" length="2503724" type="audio/mpeg"/>
@@ -71,9 +80,11 @@
   </item>
   <item>
     <title>Delimitation bill in Rajya Sabha, Sensex falls, Hormuz tanker hit | Wed, Dec 2</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-12-02.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-12-02.html</link>
     <description>The delimitation package is now before the Rajya Sabha, a day after it cleared the Lok Sabha. Sixteen hours have been set aside for debate, with a vote expected Thursday. The constitution amendment needs a two-thirds majority. Prime Minister Narendra Modi urged parties that voted against it to &quot;correct their mistake tomorrow,&quot; and asked for a unanimous decision. Opposition leader Mallikarjun Kharg…</description>
     <itunes:summary>The delimitation package is now before the Rajya Sabha, a day after it cleared the Lok Sabha. Sixteen hours have been set aside for debate, with a vote expected Thursday. The constitution amendment needs a two-thirds majority. Prime Minister Narendra Modi urged parties that voted against it to &quot;correct their mistake tomorrow,&quot; and asked for a unanimous decision. Opposition leader Mallikarjun Kharg…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-12-02</guid>
     <pubDate>Wed, 02 Dec 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-12-02.mp3" length="2602780" type="audio/mpeg"/>
@@ -84,9 +95,11 @@
   </item>
   <item>
     <title>Lok Sabha passes delimitation bill, Sensex falls, Gukesh loses again | Tue, Dec 1</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-12-01.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-12-01.html</link>
     <description>The Lok Sabha has passed the government&#x27;s delimitation package. The Constitution amendment bill won the required two-thirds majority, with three hundred and sixty-three members voting in favour and one hundred and sixty-six against, with one abstention. The bills would raise the Lok Sabha&#x27;s maximum strength from five hundred and forty-three to eight hundred and fifty seats, expand every state&#x27;s sh…</description>
     <itunes:summary>The Lok Sabha has passed the government&#x27;s delimitation package. The Constitution amendment bill won the required two-thirds majority, with three hundred and sixty-three members voting in favour and one hundred and sixty-six against, with one abstention. The bills would raise the Lok Sabha&#x27;s maximum strength from five hundred and forty-three to eight hundred and fifty seats, expand every state&#x27;s sh…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-12-01</guid>
     <pubDate>Tue, 01 Dec 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-12-01.mp3" length="2745722" type="audio/mpeg"/>
@@ -97,9 +110,11 @@
   </item>
   <item>
     <title>India GDP grows 7.9%, Sensex jumps, delimitation bill debated | Mon, Nov 30</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-30.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-30.html</link>
     <description>Parliament&#x27;s special session on delimitation is under way. Law minister Arjun Ram Meghwal reintroduced three bills in the Lok Sabha amid protests and slogans from opposition members, after the House withdrew the versions defeated in April. The package would allow delimitation based on the twenty eleven Census, raise the maximum strength of the Lok Sabha from five hundred and fifty to eight hundred…</description>
     <itunes:summary>Parliament&#x27;s special session on delimitation is under way. Law minister Arjun Ram Meghwal reintroduced three bills in the Lok Sabha amid protests and slogans from opposition members, after the House withdrew the versions defeated in April. The package would allow delimitation based on the twenty eleven Census, raise the maximum strength of the Lok Sabha from five hundred and fifty to eight hundred…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-30</guid>
     <pubDate>Mon, 30 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-30.mp3" length="2620021" type="audio/mpeg"/>
@@ -110,9 +125,11 @@
   </item>
   <item>
     <title>Stalin rejects INDIA bloc on delimitation, Ramayana passes Dhurandhar 2 | Sun, Nov 29</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-29.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-29.html</link>
     <description>The opposition&#x27;s last-minute push to stop the delimitation bill has failed in Chennai. Sonia Gandhi, Rahul Gandhi, Mallikarjun Kharge and other INDIA bloc leaders met D M K chief M K Stalin on Sunday, but he stood by his party&#x27;s support for the bill. Stalin told P T I, &quot;if the Delimitation Bill is defeated, Tamil Nadu will lose even the minimal protection it has.&quot; Congress leaders then headed to M…</description>
     <itunes:summary>The opposition&#x27;s last-minute push to stop the delimitation bill has failed in Chennai. Sonia Gandhi, Rahul Gandhi, Mallikarjun Kharge and other INDIA bloc leaders met D M K chief M K Stalin on Sunday, but he stood by his party&#x27;s support for the bill. Stalin told P T I, &quot;if the Delimitation Bill is defeated, Tamil Nadu will lose even the minimal protection it has.&quot; Congress leaders then headed to M…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-29</guid>
     <pubDate>Sun, 29 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-29.mp3" length="2857630" type="audio/mpeg"/>
@@ -123,9 +140,11 @@
   </item>
   <item>
     <title>DMK backs delimitation bill, Ramayana tops 1,000 crore | Sat, Nov 28</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-28.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-28.html</link>
     <description>The battle lines are drawn ahead of Monday&#x27;s special sitting of Parliament on delimitation. The government&#x27;s bill would raise Lok Sabha seats by fifty percent in every state and Union territory, with an overall ceiling of eight hundred and fifty, to bring in reservation for women. On Saturday, Union minister Arjun Ram Meghwal shared a map showing the House growing from five hundred and forty-three…</description>
     <itunes:summary>The battle lines are drawn ahead of Monday&#x27;s special sitting of Parliament on delimitation. The government&#x27;s bill would raise Lok Sabha seats by fifty percent in every state and Union territory, with an overall ceiling of eight hundred and fifty, to bring in reservation for women. On Saturday, Union minister Arjun Ram Meghwal shared a map showing the House growing from five hundred and forty-three…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-28</guid>
     <pubDate>Sat, 28 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-28.mp3" length="2465480" type="audio/mpeg"/>
@@ -136,9 +155,11 @@
   </item>
   <item>
     <title>Cabinet Clears Lok Sabha Seat Expansion Bill; Sensex Falls 989 Points | Fri, Nov 27</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-27.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-27.html</link>
     <description>The Union Cabinet has approved a fresh Constitution amendment bill that would raise the number of Lok Sabha seats by fifty percent in every state, while freezing each state&#x27;s current share of seats until twenty fifty-one. The bill is tied to bringing in thirty-three percent reservation for women in Parliament and state legislatures. It comes after a similar bill was defeated in the Lok Sabha in Ap…</description>
     <itunes:summary>The Union Cabinet has approved a fresh Constitution amendment bill that would raise the number of Lok Sabha seats by fifty percent in every state, while freezing each state&#x27;s current share of seats until twenty fifty-one. The bill is tied to bringing in thirty-three percent reservation for women in Parliament and state legislatures. It comes after a similar bill was defeated in the Lok Sabha in Ap…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-27</guid>
     <pubDate>Fri, 27 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-27.mp3" length="2651054" type="audio/mpeg"/>
@@ -149,9 +170,11 @@
   </item>
   <item>
     <title>Tata Trusts challenge Chandrasekaran, India rejects US tariff claims | Thu, Nov 26</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-26.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-26.html</link>
     <description>India says it does not have structural excess capacity in any sector, pushing back on the United States after Washington proposed a tariff of up to twenty-five percent on Indian goods. The Commerce Ministry said it is examining the U.S. Trade Representative&#x27;s notice, that India engaged constructively throughout the investigation, and that it remains committed to an early conclusion of the India-U.…</description>
     <itunes:summary>India says it does not have structural excess capacity in any sector, pushing back on the United States after Washington proposed a tariff of up to twenty-five percent on Indian goods. The Commerce Ministry said it is examining the U.S. Trade Representative&#x27;s notice, that India engaged constructively throughout the investigation, and that it remains committed to an early conclusion of the India-U.…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-26</guid>
     <pubDate>Thu, 26 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-26.mp3" length="2848226" type="audio/mpeg"/>
@@ -162,9 +185,11 @@
   </item>
   <item>
     <title>US proposes 25% tariff on India, Sensex jumps 1,500 points | Wed, Nov 25</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-25.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-25.html</link>
     <description>The United States has proposed a tariff of up to twenty-five percent on all Indian goods, after concluding two Section three-oh-one trade investigations, one into goods made with forced labour and one into what Washington calls excess industrial capacity. The U.S. Trade Representative said the rate would fall to seventeen percent if India and the United States sign a formal trade deal. That would …</description>
     <itunes:summary>The United States has proposed a tariff of up to twenty-five percent on all Indian goods, after concluding two Section three-oh-one trade investigations, one into goods made with forced labour and one into what Washington calls excess industrial capacity. The U.S. Trade Representative said the rate would fall to seventeen percent if India and the United States sign a formal trade deal. That would …</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-25</guid>
     <pubDate>Wed, 25 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-25.mp3" length="2593062" type="audio/mpeg"/>
@@ -175,9 +200,11 @@
   </item>
   <item>
     <title>BJP and Akali Dal reunite for Punjab, Sooryavanshi&#x27;s record 204 | Tue, Nov 24</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-24.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-24.html</link>
     <description>The B J P and the Shiromani Akali Dal are back together. The two parties announced on Tuesday that they will contest all one hundred and seventeen seats in Punjab&#x27;s twenty twenty-seven Assembly election as allies, six years after the Akali Dal quit the National Democratic Alliance over the now-repealed farm laws. Union Home Minister Amit Shah said the Akali Dal will be the senior partner, and its …</description>
     <itunes:summary>The B J P and the Shiromani Akali Dal are back together. The two parties announced on Tuesday that they will contest all one hundred and seventeen seats in Punjab&#x27;s twenty twenty-seven Assembly election as allies, six years after the Akali Dal quit the National Democratic Alliance over the now-repealed farm laws. Union Home Minister Amit Shah said the Akali Dal will be the senior partner, and its …</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-24</guid>
     <pubDate>Tue, 24 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-24.mp3" length="2649487" type="audio/mpeg"/>
@@ -188,9 +215,11 @@
   </item>
   <item>
     <title>India announces Rs 15,000 crore Nepal package, Sensex falls 1,484 | Mon, Nov 23</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-23.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-23.html</link>
     <description>India has announced a development package of about fifteen thousand crore rupees for Nepal, as Prime Minister Narendra Modi hosted Nepal&#x27;s Prime Minister Balendra Shah in New Delhi. The package includes three thousand five hundred crore rupees in grants for post-disaster reconstruction and new infrastructure, and an eleven thousand five hundred crore rupee line of credit for energy projects. The t…</description>
     <itunes:summary>India has announced a development package of about fifteen thousand crore rupees for Nepal, as Prime Minister Narendra Modi hosted Nepal&#x27;s Prime Minister Balendra Shah in New Delhi. The package includes three thousand five hundred crore rupees in grants for post-disaster reconstruction and new infrastructure, and an eleven thousand five hundred crore rupee line of credit for energy projects. The t…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-23</guid>
     <pubDate>Mon, 23 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-23.mp3" length="2591808" type="audio/mpeg"/>
@@ -201,9 +230,11 @@
   </item>
   <item>
     <title>Nepal PM Balen Shah in Delhi, India post record 720 in Wellington | Sun, Nov 22</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-22.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-22.html</link>
     <description>Nepal&#x27;s Prime Minister Balendra Shah, known as Balen, has arrived in New Delhi on his first bilateral foreign visit since taking office in March. The rapper-turned-politician is visiting at Prime Minister Narendra Modi&#x27;s invitation. The two leaders will hold delegation-level talks on Monday, followed by a joint press conference. Mr. Shah is also set to meet President Droupadi Murmu and External Af…</description>
     <itunes:summary>Nepal&#x27;s Prime Minister Balendra Shah, known as Balen, has arrived in New Delhi on his first bilateral foreign visit since taking office in March. The rapper-turned-politician is visiting at Prime Minister Narendra Modi&#x27;s invitation. The two leaders will hold delegation-level talks on Monday, followed by a joint press conference. Mr. Shah is also set to meet President Droupadi Murmu and External Af…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-22</guid>
     <pubDate>Sun, 22 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-22.mp3" length="2413444" type="audio/mpeg"/>
@@ -214,9 +245,11 @@
   </item>
   <item>
     <title>KL Rahul century puts India ahead in Wellington, Manipur liquor deaths | Sat, Nov 21</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-21.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-21.html</link>
     <description>At least thirteen people have died and more than three hundred have been taken to hospital after drinking spurious liquor in Manipur&#x27;s Chandel district, police said on Saturday. The illness began on November eighteenth. Most of the patients are from Chakpikarong and nearby areas, and they are being treated at several hospitals in Imphal.</description>
     <itunes:summary>At least thirteen people have died and more than three hundred have been taken to hospital after drinking spurious liquor in Manipur&#x27;s Chandel district, police said on Saturday. The illness began on November eighteenth. Most of the patients are from Chakpikarong and nearby areas, and they are being treated at several hospitals in Imphal.</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-21</guid>
     <pubDate>Sat, 21 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-21.mp3" length="2357333" type="audio/mpeg"/>
@@ -227,9 +260,11 @@
   </item>
   <item>
     <title>Cyclone Akvan hits Odisha, Sensex jumps, Congress wins Rajasthan polls | Fri, Nov 20</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-20.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-20.html</link>
     <description>Cyclone Akvan has crossed the coast near Gopalpur in south Odisha, and officials say there have been no reports of deaths. The storm made landfall between seven thirty and eight thirty on Friday morning, India time, with winds of seventy to eighty kilometres an hour, gusting to ninety, and has since weakened into a deep depression. Parts of Ganjam district got around two hundred millimetres of rai…</description>
     <itunes:summary>Cyclone Akvan has crossed the coast near Gopalpur in south Odisha, and officials say there have been no reports of deaths. The storm made landfall between seven thirty and eight thirty on Friday morning, India time, with winds of seventy to eighty kilometres an hour, gusting to ninety, and has since weakened into a deep depression. Parts of Ganjam district got around two hundred millimetres of rai…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-20</guid>
     <pubDate>Fri, 20 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-20.mp3" length="2555133" type="audio/mpeg"/>
@@ -240,9 +275,11 @@
   </item>
   <item>
     <title>Cyclone Akvan heads for Odisha, Sensex jumps 990 points | Thu, Nov 19</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-19.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-19.html</link>
     <description>Cyclone Akvan has changed course and is now headed for the Odisha coast. The India Meteorological Department says the severe cyclonic storm is likely to cross the coast between Narsapur in Andhra Pradesh and Puri in Odisha, close to Gopalpur, by noon on Friday, India time, with winds of ninety to one hundred kilometres an hour, gusting to one hundred and ten. That is weaker than earlier forecast. …</description>
     <itunes:summary>Cyclone Akvan has changed course and is now headed for the Odisha coast. The India Meteorological Department says the severe cyclonic storm is likely to cross the coast between Narsapur in Andhra Pradesh and Puri in Odisha, close to Gopalpur, by noon on Friday, India time, with winds of ninety to one hundred kilometres an hour, gusting to one hundred and ten. That is weaker than earlier forecast. …</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-19</guid>
     <pubDate>Thu, 19 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-19.mp3" length="2604974" type="audio/mpeg"/>
@@ -253,9 +290,11 @@
   </item>
   <item>
     <title>Cyclone Akvan nears Andhra, Indian tanker crew hit in Hormuz | Wed, Nov 18</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-18.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-18.html</link>
     <description>Another cyclone is headed for India&#x27;s east coast. The India Meteorological Department says Cyclone Akvan, now over the Bay of Bengal, is likely to become a very severe cyclonic storm by Thursday. It is expected to cross the Andhra Pradesh coast between Nellore and Visakhapatnam around noon on Friday, November twentieth, with winds of one hundred and twenty to one hundred and thirty kilometres an h…</description>
     <itunes:summary>Another cyclone is headed for India&#x27;s east coast. The India Meteorological Department says Cyclone Akvan, now over the Bay of Bengal, is likely to become a very severe cyclonic storm by Thursday. It is expected to cross the Andhra Pradesh coast between Nellore and Visakhapatnam around noon on Friday, November twentieth, with winds of one hundred and twenty to one hundred and thirty kilometres an h…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-18</guid>
     <pubDate>Wed, 18 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-18.mp3" length="2314702" type="audio/mpeg"/>
@@ -266,9 +305,11 @@
   </item>
   <item>
     <title>Dhoni retires from IPL, Quad summit in Manila | Tue, Nov 17</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-17.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-17.html</link>
     <description>Prime Minister Narendra Modi has joined President Donald Trump and the prime ministers of Australia and Japan in Manila for the first in-person Quad summit since twenty twenty-four. Mr. Modi called the Quad a constructive and trusted partnership. The leaders announced a business leaders&#x27; forum, an artificial intelligence initiative, and new cooperation on maritime and cyber security. Earlier, at t…</description>
     <itunes:summary>Prime Minister Narendra Modi has joined President Donald Trump and the prime ministers of Australia and Japan in Manila for the first in-person Quad summit since twenty twenty-four. Mr. Modi called the Quad a constructive and trusted partnership. The leaders announced a business leaders&#x27; forum, an artificial intelligence initiative, and new cooperation on maritime and cyber security. Earlier, at t…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-17</guid>
     <pubDate>Tue, 17 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-17.mp3" length="1980230" type="audio/mpeg"/>
@@ -279,9 +320,11 @@
   </item>
   <item>
     <title>India News Today – Monday, November 16, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-16.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-16.html</link>
     <description>Prime Minister Narendra Modi has arrived in Manila for the ASEAN-India Summit and the East Asia Summit, both on Tuesday. He later attended a gala dinner hosted by Philippine President Ferdinand Marcos Junior. The White House says President Donald Trump will join a Quad leaders&#x27; meeting in Manila on Tuesday evening with Mr. Modi and the prime ministers of Australia and Japan. It would be the first …</description>
     <itunes:summary>Prime Minister Narendra Modi has arrived in Manila for the ASEAN-India Summit and the East Asia Summit, both on Tuesday. He later attended a gala dinner hosted by Philippine President Ferdinand Marcos Junior. The White House says President Donald Trump will join a Quad leaders&#x27; meeting in Manila on Tuesday evening with Mr. Modi and the prime ministers of Australia and Japan. It would be the first …</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-16</guid>
     <pubDate>Mon, 16 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-16.mp3" length="2048253" type="audio/mpeg"/>
@@ -292,9 +335,11 @@
   </item>
   <item>
     <title>India News Today – Sunday, November 15, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-15.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-15.html</link>
     <description>A new storm is forming in the Bay of Bengal, and the India Meteorological Department says it is likely to become a cyclonic storm on Monday and a severe cyclonic storm on Tuesday, then move toward the Andhra Pradesh coast. Once it becomes a cyclone, it will be called Akvan, a name proposed by Iran. The Indian Express says it would be the third cyclone to approach the state in less than a month, af…</description>
     <itunes:summary>A new storm is forming in the Bay of Bengal, and the India Meteorological Department says it is likely to become a cyclonic storm on Monday and a severe cyclonic storm on Tuesday, then move toward the Andhra Pradesh coast. Once it becomes a cyclone, it will be called Akvan, a name proposed by Iran. The Indian Express says it would be the third cyclone to approach the state in less than a month, af…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-15</guid>
     <pubDate>Sun, 15 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-15.mp3" length="2053582" type="audio/mpeg"/>
@@ -305,9 +350,11 @@
   </item>
   <item>
     <title>India News Today – Saturday, November 14, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-14.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-14.html</link>
     <description>External Affairs Minister S Jaishankar says a trade deal with the United States is approaching the finishing line and could be sealed soon. Speaking at the Hindustan Times Leadership Summit, he said the bulk of the issues have been sorted out, and that many of the remaining ones are not so much at India&#x27;s end. Prime Minister Narendra Modi is likely to visit the US for the G twenty Summit next mont…</description>
     <itunes:summary>External Affairs Minister S Jaishankar says a trade deal with the United States is approaching the finishing line and could be sealed soon. Speaking at the Hindustan Times Leadership Summit, he said the bulk of the issues have been sorted out, and that many of the remaining ones are not so much at India&#x27;s end. Prime Minister Narendra Modi is likely to visit the US for the G twenty Summit next mont…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-14</guid>
     <pubDate>Sat, 14 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-14.mp3" length="2085555" type="audio/mpeg"/>
@@ -318,9 +365,11 @@
   </item>
   <item>
     <title>India News Today – Friday, November 13, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-13.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-13.html</link>
     <description>The External Affairs Ministry says India has a national policy on Pakistan and expects everyone to follow it. Spokesperson Randhir Jaiswal was asked about an invitation to Punjab Chief Minister Bhagwant Mann to be chief guest at an international Punjabi conference in Lahore on November twenty-seventh. Jaiswal said political clearance for such trips is assessed in line with that policy, and that In…</description>
     <itunes:summary>The External Affairs Ministry says India has a national policy on Pakistan and expects everyone to follow it. Spokesperson Randhir Jaiswal was asked about an invitation to Punjab Chief Minister Bhagwant Mann to be chief guest at an international Punjabi conference in Lahore on November twenty-seventh. Jaiswal said political clearance for such trips is assessed in line with that policy, and that In…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-13</guid>
     <pubDate>Fri, 13 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-13.mp3" length="2036654" type="audio/mpeg"/>
@@ -331,9 +380,11 @@
   </item>
   <item>
     <title>India News Today – Thursday, November 12, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-12.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-12.html</link>
     <description>Security forces in Jammu and Kashmir have recovered the bullet-riddled bodies of two Special Police Officers in Kishtwar district. Police named them as Rachpal Kumar and Bobby Chand. The two went missing on Wednesday from a border area, and their bodies were found in the Dacchan forest with their service weapons gone. It came hours after three CRPF personnel were wounded in a gun attack on a check…</description>
     <itunes:summary>Security forces in Jammu and Kashmir have recovered the bullet-riddled bodies of two Special Police Officers in Kishtwar district. Police named them as Rachpal Kumar and Bobby Chand. The two went missing on Wednesday from a border area, and their bodies were found in the Dacchan forest with their service weapons gone. It came hours after three CRPF personnel were wounded in a gun attack on a check…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-12</guid>
     <pubDate>Thu, 12 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-12.mp3" length="1982110" type="audio/mpeg"/>
@@ -344,9 +395,11 @@
   </item>
   <item>
     <title>India News Today – Wednesday, November 11, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-11.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-11.html</link>
     <description>Gunmen on a motorcycle opened fire on a CRPF checkpoint in Jammu and Kashmir&#x27;s Kulgam district on Wednesday afternoon before fleeing. The CRPF says two of its personnel were injured, while other officials put the number at three, with one in critical condition. The Indian Express says it is the first terror attack there since July thirty-first. A search operation is under way.</description>
     <itunes:summary>Gunmen on a motorcycle opened fire on a CRPF checkpoint in Jammu and Kashmir&#x27;s Kulgam district on Wednesday afternoon before fleeing. The CRPF says two of its personnel were injured, while other officials put the number at three, with one in critical condition. The Indian Express says it is the first terror attack there since July thirty-first. A search operation is under way.</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-11</guid>
     <pubDate>Wed, 11 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-11.mp3" length="1997157" type="audio/mpeg"/>
@@ -357,9 +410,11 @@
   </item>
   <item>
     <title>India News Today – Tuesday, November 10, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-10.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-10.html</link>
     <description>Sonia Gandhi&#x27;s memoir, Belonging: A Journey of Love, was released on Tuesday, and it has already stirred a row. In the book, she writes that in twenty ten, Pranab Mukherjee &quot;shocked&quot; her by suggesting it was time for &quot;a change at the top,&quot; which she understood as a hint of his long-held desire to become prime minister. His daughter, Sharmistha Mukherjee, hit back on social media, asking, &quot;Is it a …</description>
     <itunes:summary>Sonia Gandhi&#x27;s memoir, Belonging: A Journey of Love, was released on Tuesday, and it has already stirred a row. In the book, she writes that in twenty ten, Pranab Mukherjee &quot;shocked&quot; her by suggesting it was time for &quot;a change at the top,&quot; which she understood as a hint of his long-held desire to become prime minister. His daughter, Sharmistha Mukherjee, hit back on social media, asking, &quot;Is it a …</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-10</guid>
     <pubDate>Tue, 10 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-10.mp3" length="2049506" type="audio/mpeg"/>
@@ -370,9 +425,11 @@
   </item>
   <item>
     <title>India News Today – Monday, November 9, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-09.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-09.html</link>
     <description>Uttar Pradesh Chief Minister Yogi Adityanath says one point two seven crore Hindu voters are missing from the state&#x27;s Election Commission rolls after the Special Intensive Revision. He also claims the number of Muslim voters rose one point six five percent after the revision. The BJP has appealed to the poll body. The state&#x27;s chief electoral officer says he&#x27;ll answer all questions on November seve…</description>
     <itunes:summary>Uttar Pradesh Chief Minister Yogi Adityanath says one point two seven crore Hindu voters are missing from the state&#x27;s Election Commission rolls after the Special Intensive Revision. He also claims the number of Muslim voters rose one point six five percent after the revision. The BJP has appealed to the poll body. The state&#x27;s chief electoral officer says he&#x27;ll answer all questions on November seve…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-09</guid>
     <pubDate>Mon, 09 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-09.mp3" length="1994022" type="audio/mpeg"/>
@@ -383,9 +440,11 @@
   </item>
   <item>
     <title>India News Today – Sunday, November 8, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-08.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-08.html</link>
     <description>Prime Minister Narendra Modi spent Diwali with security forces in Chhattisgarh&#x27;s Bastar district, addressing personnel at a CoBRA operations base in Karanpur. He said that for the first time in forty-seven years, not a single CRPF jawan lost his life on duty over the past year. Modi said armed Naxals have been defeated, but warned that what he called &quot;dimagi Naxals,&quot; or Naxals of the mind, remain …</description>
     <itunes:summary>Prime Minister Narendra Modi spent Diwali with security forces in Chhattisgarh&#x27;s Bastar district, addressing personnel at a CoBRA operations base in Karanpur. He said that for the first time in forty-seven years, not a single CRPF jawan lost his life on duty over the past year. Modi said armed Naxals have been defeated, but warned that what he called &quot;dimagi Naxals,&quot; or Naxals of the mind, remain …</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-08</guid>
     <pubDate>Sun, 08 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-08.mp3" length="2040102" type="audio/mpeg"/>
@@ -396,9 +455,11 @@
   </item>
   <item>
     <title>India News Today – Saturday, November 7, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-07.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-07.html</link>
     <description>The BJP is reaching out to Sharad Pawar and his NCP-SP faction as it looks to build support for fresh delimitation and women&#x27;s reservation bills that need a two-thirds majority in Parliament. Prime Minister Narendra Modi recently phoned Pawar in hospital, and Home Minister Amit Shah met an NCP delegation in Delhi. Maharashtra Chief Minister Devendra Fadnavis said any merger of the two NCP factions…</description>
     <itunes:summary>The BJP is reaching out to Sharad Pawar and his NCP-SP faction as it looks to build support for fresh delimitation and women&#x27;s reservation bills that need a two-thirds majority in Parliament. Prime Minister Narendra Modi recently phoned Pawar in hospital, and Home Minister Amit Shah met an NCP delegation in Delhi. Maharashtra Chief Minister Devendra Fadnavis said any merger of the two NCP factions…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-07</guid>
     <pubDate>Sat, 07 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-07.mp3" length="2117843" type="audio/mpeg"/>
@@ -409,9 +470,11 @@
   </item>
   <item>
     <title>India News Today – Friday, November 6, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-06.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-06.html</link>
     <description>Delhi and the National Capital Region moved to Stage Three of the Graded Response Action Plan on Friday as air quality edged toward the severe category. The Commission for Air Quality Management imposed the tighter curbs, which limit construction dust, restrict older diesel vehicles, and step up other emergency measures ahead of Diwali. The Delhi government also appealed to residents to burst only…</description>
     <itunes:summary>Delhi and the National Capital Region moved to Stage Three of the Graded Response Action Plan on Friday as air quality edged toward the severe category. The Commission for Air Quality Management imposed the tighter curbs, which limit construction dust, restrict older diesel vehicles, and step up other emergency measures ahead of Diwali. The Delhi government also appealed to residents to burst only…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-06</guid>
     <pubDate>Fri, 06 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-06.mp3" length="2007502" type="audio/mpeg"/>
@@ -422,9 +485,11 @@
   </item>
   <item>
     <title>India News Today – Thursday, November 5, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-05.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-05.html</link>
     <description>Union Home Minister Amit Shah on Thursday challenged Congress leader Rahul Gandhi to seek a special session of Parliament on the Special Intensive Revision of electoral rolls. Speaking at a BJP Loktantra Bachao rally in Karnal, Haryana, Shah said the government was ready for debate if Gandhi wrote to Prime Minister Narendra Modi. He also asked Gandhi to account for his recent Vietnam visit, includ…</description>
     <itunes:summary>Union Home Minister Amit Shah on Thursday challenged Congress leader Rahul Gandhi to seek a special session of Parliament on the Special Intensive Revision of electoral rolls. Speaking at a BJP Loktantra Bachao rally in Karnal, Haryana, Shah said the government was ready for debate if Gandhi wrote to Prime Minister Narendra Modi. He also asked Gandhi to account for his recent Vietnam visit, includ…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-05</guid>
     <pubDate>Thu, 05 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-05.mp3" length="2066747" type="audio/mpeg"/>
@@ -435,9 +500,11 @@
   </item>
   <item>
     <title>India News Today – Wednesday, November 4, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-04.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-04.html</link>
     <description>The Union Cabinet has overhauled the Agnipath scheme. Chief of Defence Staff General N S Raja Subramani said Agniveers who finish their four-year tenure will still see the top twenty-five percent retained on merit. The remaining seventy-five percent will now be offered a two-year second engagement, with a path to join the armed forces as regular soldiers if they meet objective selection criteria. …</description>
     <itunes:summary>The Union Cabinet has overhauled the Agnipath scheme. Chief of Defence Staff General N S Raja Subramani said Agniveers who finish their four-year tenure will still see the top twenty-five percent retained on merit. The remaining seventy-five percent will now be offered a two-year second engagement, with a path to join the armed forces as regular soldiers if they meet objective selection criteria. …</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-04</guid>
     <pubDate>Wed, 04 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-04.mp3" length="2097154" type="audio/mpeg"/>
@@ -448,9 +515,11 @@
   </item>
   <item>
     <title>India News Today – Tuesday, November 3, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-03.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-03.html</link>
     <description>Cyclone Murasu has made landfall on India&#x27;s east coast. The India Meteorological Department says the severe cyclonic storm crossed near Ongole in Andhra Pradesh&#x27;s Prakasam district early Tuesday, with winds of one hundred to one hundred and ten kilometres an hour, gusting to one hundred and twenty. By afternoon it had weakened into a cyclonic storm. Officials report hundreds of trees uprooted, ele…</description>
     <itunes:summary>Cyclone Murasu has made landfall on India&#x27;s east coast. The India Meteorological Department says the severe cyclonic storm crossed near Ongole in Andhra Pradesh&#x27;s Prakasam district early Tuesday, with winds of one hundred to one hundred and ten kilometres an hour, gusting to one hundred and twenty. By afternoon it had weakened into a cyclonic storm. Officials report hundreds of trees uprooted, ele…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-03</guid>
     <pubDate>Tue, 03 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-03.mp3" length="2128501" type="audio/mpeg"/>
@@ -461,9 +530,11 @@
   </item>
   <item>
     <title>India News Today – Monday, November 2, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-02.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-02.html</link>
     <description>A severe cyclone is bearing down on India&#x27;s east coast tonight. The India Meteorological Department says Cyclone Murasu is expected to cross the south Andhra Pradesh coast between Nellore and Narsapur, close to Ongole, between eleven thirty Monday night and four on Tuesday morning, local time. Winds could reach one hundred and ten kilometres an hour, gusting to one hundred and twenty, with a storm…</description>
     <itunes:summary>A severe cyclone is bearing down on India&#x27;s east coast tonight. The India Meteorological Department says Cyclone Murasu is expected to cross the south Andhra Pradesh coast between Nellore and Narsapur, close to Ongole, between eleven thirty Monday night and four on Tuesday morning, local time. Winds could reach one hundred and ten kilometres an hour, gusting to one hundred and twenty, with a storm…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-02</guid>
     <pubDate>Mon, 02 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-02.mp3" length="1957033" type="audio/mpeg"/>
@@ -474,9 +545,11 @@
   </item>
   <item>
     <title>India News Today – Sunday, November 1, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-01.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-11-01.html</link>
     <description>India&#x27;s opposition took its fight with the Election Commission to the streets of Delhi on Sunday. The INDIA bloc held a &quot;Chalo Dilli&quot; rally at Ramlila Maidan, a day after its symbolic public impeachment of Chief Election Commissioner Gyanesh Kumar. Rahul Gandhi, Sonia Gandhi, Mallikarjun Kharge, Akhilesh Yadav and Mamata Banerjee were among the leaders who addressed the crowd over alleged irregula…</description>
     <itunes:summary>India&#x27;s opposition took its fight with the Election Commission to the streets of Delhi on Sunday. The INDIA bloc held a &quot;Chalo Dilli&quot; rally at Ramlila Maidan, a day after its symbolic public impeachment of Chief Election Commissioner Gyanesh Kumar. Rahul Gandhi, Sonia Gandhi, Mallikarjun Kharge, Akhilesh Yadav and Mamata Banerjee were among the leaders who addressed the crowd over alleged irregula…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-11-01</guid>
     <pubDate>Sun, 01 Nov 2026 06:47:00 -0800</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-11-01.mp3" length="2084302" type="audio/mpeg"/>
@@ -487,9 +560,11 @@
   </item>
   <item>
     <title>India News Today – Saturday, October 31, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-31.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-31.html</link>
     <description>India&#x27;s opposition held what it called a public impeachment of Chief Election Commissioner Gyanesh Kumar on Saturday. The symbolic event, postponed a day by rain, took place at Congress president Mallikarjun Kharge&#x27;s home in New Delhi, with former Lok Sabha Speaker Meira Kumar presiding. Kharge moved a resolution listing six charges, including the deletion of thirteen point two crore voters during…</description>
     <itunes:summary>India&#x27;s opposition held what it called a public impeachment of Chief Election Commissioner Gyanesh Kumar on Saturday. The symbolic event, postponed a day by rain, took place at Congress president Mallikarjun Kharge&#x27;s home in New Delhi, with former Lok Sabha Speaker Meira Kumar presiding. Kharge moved a resolution listing six charges, including the deletion of thirteen point two crore voters during…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-10-31</guid>
     <pubDate>Sat, 31 Oct 2026 06:47:00 -0700</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-31.mp3" length="2068315" type="audio/mpeg"/>
@@ -500,9 +575,11 @@
   </item>
   <item>
     <title>India News Today – Friday, October 30, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-30.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-30.html</link>
     <description>A helicopter crashed in Uttarakhand on Friday afternoon, killing all six people on board, including the pilot. The Trans Bharat Aviation helicopter was flying from Badrinath to Dehradun when it went down near Joshimath in Chamoli district amid rain and heavy cloud. Officials say it lost contact shortly after takeoff.</description>
     <itunes:summary>A helicopter crashed in Uttarakhand on Friday afternoon, killing all six people on board, including the pilot. The Trans Bharat Aviation helicopter was flying from Badrinath to Dehradun when it went down near Joshimath in Chamoli district amid rain and heavy cloud. Officials say it lost contact shortly after takeoff.</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-10-30</guid>
     <pubDate>Fri, 30 Oct 2026 06:47:00 -0700</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-30.mp3" length="1958287" type="audio/mpeg"/>
@@ -513,9 +590,11 @@
   </item>
   <item>
     <title>India News Today – Thursday, October 29, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-29.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-29.html</link>
     <description>The Supreme Court says banks and financial institutions must compensate victims of digital fraud if an investigation finds lapses in due diligence. The court said lenders need safeguards to flag suspicious transactions before money leaves an account, and should alert nearby police stations about unusual activity. The bench also said it would examine the Reserve Bank of India&#x27;s proposed new know-yo…</description>
     <itunes:summary>The Supreme Court says banks and financial institutions must compensate victims of digital fraud if an investigation finds lapses in due diligence. The court said lenders need safeguards to flag suspicious transactions before money leaves an account, and should alert nearby police stations about unusual activity. The bench also said it would examine the Reserve Bank of India&#x27;s proposed new know-yo…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-10-29</guid>
     <pubDate>Thu, 29 Oct 2026 06:47:00 -0700</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-29.mp3" length="1991201" type="audio/mpeg"/>
@@ -526,9 +605,11 @@
   </item>
   <item>
     <title>India News Today – Wednesday, October 28, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-28.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-28.html</link>
     <description>Cyclone Arnab has crossed the Andhra Pradesh coast and is now weakening. The India Meteorological Department says the very severe cyclonic storm made landfall near Narsapur in West Godavari district early Wednesday, with winds gusting to one hundred and fifty kilometers an hour, before weakening into a severe cyclonic storm over land. The Hindu reports five people have been killed in the state. Ch…</description>
     <itunes:summary>Cyclone Arnab has crossed the Andhra Pradesh coast and is now weakening. The India Meteorological Department says the very severe cyclonic storm made landfall near Narsapur in West Godavari district early Wednesday, with winds gusting to one hundred and fifty kilometers an hour, before weakening into a severe cyclonic storm over land. The Hindu reports five people have been killed in the state. Ch…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-10-28</guid>
     <pubDate>Wed, 28 Oct 2026 06:47:00 -0700</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-28.mp3" length="2051074" type="audio/mpeg"/>
@@ -539,9 +620,11 @@
   </item>
   <item>
     <title>India News Today – Tuesday, October 27, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-27.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-27.html</link>
     <description>Cyclone Arnab is closing in on India&#x27;s east coast. The India Meteorological Department says the very severe cyclonic storm was about one hundred and forty kilometers from Kakinada on Tuesday afternoon, and is expected to cross the Andhra Pradesh coast just south of Yanam by Wednesday forenoon, with winds gusting to one hundred and fifty kilometers an hour. A storm surge of one to two meters could …</description>
     <itunes:summary>Cyclone Arnab is closing in on India&#x27;s east coast. The India Meteorological Department says the very severe cyclonic storm was about one hundred and forty kilometers from Kakinada on Tuesday afternoon, and is expected to cross the Andhra Pradesh coast just south of Yanam by Wednesday forenoon, with winds gusting to one hundred and fifty kilometers an hour. A storm surge of one to two meters could …</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-10-27</guid>
     <pubDate>Tue, 27 Oct 2026 06:47:00 -0700</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-27.mp3" length="2005621" type="audio/mpeg"/>
@@ -552,9 +635,11 @@
   </item>
   <item>
     <title>India News Today – Monday, October 26, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-26.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-26.html</link>
     <description>Cyclone Arnab is bearing down on India&#x27;s east coast. The India Meteorological Department says it will strengthen into a very severe cyclonic storm and cross the coast near Yanam or Kakinada in Andhra Pradesh around noon on Wednesday, October twenty-eighth, with winds gusting to one hundred and forty kilometers an hour. Andhra Pradesh has identified about five hundred and seventy thousand vulnerabl…</description>
     <itunes:summary>Cyclone Arnab is bearing down on India&#x27;s east coast. The India Meteorological Department says it will strengthen into a very severe cyclonic storm and cross the coast near Yanam or Kakinada in Andhra Pradesh around noon on Wednesday, October twenty-eighth, with winds gusting to one hundred and forty kilometers an hour. Andhra Pradesh has identified about five hundred and seventy thousand vulnerabl…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-10-26</guid>
     <pubDate>Mon, 26 Oct 2026 06:47:00 -0700</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-26.mp3" length="1971453" type="audio/mpeg"/>
@@ -565,9 +650,11 @@
   </item>
   <item>
     <title>India News Today – Sunday, October 25, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-25.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-25.html</link>
     <description>India&#x27;s east coast is bracing for a powerful storm. The India Meteorological Department says a depression over the Bay of Bengal is likely to intensify into a very severe cyclonic storm and cross the Andhra Pradesh coast between Bapatla and Visakhapatnam on October twenty-eighth. Winds could reach one hundred and twenty-five kilometers an hour, gusting to one hundred and forty. Extremely heavy rai…</description>
     <itunes:summary>India&#x27;s east coast is bracing for a powerful storm. The India Meteorological Department says a depression over the Bay of Bengal is likely to intensify into a very severe cyclonic storm and cross the Andhra Pradesh coast between Bapatla and Visakhapatnam on October twenty-eighth. Winds could reach one hundred and twenty-five kilometers an hour, gusting to one hundred and forty. Extremely heavy rai…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-10-25</guid>
     <pubDate>Sun, 25 Oct 2026 06:47:00 -0700</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-25.mp3" length="1976155" type="audio/mpeg"/>
@@ -578,9 +665,11 @@
   </item>
   <item>
     <title>India News Today – Saturday, October 24, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-24.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-24.html</link>
     <description>The fight over India&#x27;s voter rolls widened on Friday. Punjab&#x27;s Assembly unanimously passed a resolution seeking an independent inquiry into alleged electoral irregularities and the functioning of the Election Commission under Chief Election Commissioner Gyanesh Kumar. Chief Minister Bhagwant Mann blamed the B J P for what he called vote loot, and demanded that the special intensive revision of ele…</description>
     <itunes:summary>The fight over India&#x27;s voter rolls widened on Friday. Punjab&#x27;s Assembly unanimously passed a resolution seeking an independent inquiry into alleged electoral irregularities and the functioning of the Election Commission under Chief Election Commissioner Gyanesh Kumar. Chief Minister Bhagwant Mann blamed the B J P for what he called vote loot, and demanded that the special intensive revision of ele…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-10-24</guid>
     <pubDate>Sat, 24 Oct 2026 06:47:00 -0700</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-24.mp3" length="1958287" type="audio/mpeg"/>
@@ -591,9 +680,11 @@
   </item>
   <item>
     <title>India News Today – Friday, October 23, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-23.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-23.html</link>
     <description>India&#x27;s foreign ministry says tension on the border with China flares up from time to time when Chinese forces depart from established patrolling patterns. Spokesperson Randhir Jaiswal spoke on Friday, a day after the chief of the Indo-Tibetan Border Police, Shatrujeet Kapur, said face-offs with Chinese troops had taken place at several locations in Arunachal Pradesh in recent days, and were still…</description>
     <itunes:summary>India&#x27;s foreign ministry says tension on the border with China flares up from time to time when Chinese forces depart from established patrolling patterns. Spokesperson Randhir Jaiswal spoke on Friday, a day after the chief of the Indo-Tibetan Border Police, Shatrujeet Kapur, said face-offs with Chinese troops had taken place at several locations in Arunachal Pradesh in recent days, and were still…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-10-23</guid>
     <pubDate>Fri, 23 Oct 2026 06:47:00 -0700</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-23.mp3" length="2052955" type="audio/mpeg"/>
@@ -604,9 +695,11 @@
   </item>
   <item>
     <title>India News Today – Thursday, October 22, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-22.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-22.html</link>
     <description>An Indian national was killed and two others were injured in an attack on Dammam airport in Saudi Arabia, officials said on Thursday. It came a day after another Indian was hurt in a drone attack on the kingdom&#x27;s Shaybah oilfield, amid a wave of strikes by Yemen&#x27;s Houthi rebels on Saudi infrastructure. The Indian Embassy has urged Indians in Saudi Arabia to stay alert, follow local instructions, a…</description>
     <itunes:summary>An Indian national was killed and two others were injured in an attack on Dammam airport in Saudi Arabia, officials said on Thursday. It came a day after another Indian was hurt in a drone attack on the kingdom&#x27;s Shaybah oilfield, amid a wave of strikes by Yemen&#x27;s Houthi rebels on Saudi infrastructure. The Indian Embassy has urged Indians in Saudi Arabia to stay alert, follow local instructions, a…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-10-22</guid>
     <pubDate>Thu, 22 Oct 2026 06:47:00 -0700</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-22.mp3" length="1994649" type="audio/mpeg"/>
@@ -617,9 +710,11 @@
   </item>
   <item>
     <title>India News Today – Wednesday, October 21, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-21.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-21.html</link>
     <description>U.S. Secretary of State Marco Rubio visited Jamnagar, Gujarat, on Wednesday, touring Reliance&#x27;s refinery complex. Rubio said India is one of the few places in the world that can refine Venezuela&#x27;s heavy crude, and called energy diversification a shared goal. In an interview with The Indian Express, he said a trade deal is weeks, not months, away, with ninety-nine percent of the work done. Presiden…</description>
     <itunes:summary>U.S. Secretary of State Marco Rubio visited Jamnagar, Gujarat, on Wednesday, touring Reliance&#x27;s refinery complex. Rubio said India is one of the few places in the world that can refine Venezuela&#x27;s heavy crude, and called energy diversification a shared goal. In an interview with The Indian Express, he said a trade deal is weeks, not months, away, with ninety-nine percent of the work done. Presiden…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-10-21</guid>
     <pubDate>Wed, 21 Oct 2026 06:47:00 -0700</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-21.mp3" length="2007502" type="audio/mpeg"/>
@@ -630,9 +725,11 @@
   </item>
   <item>
     <title>India News Today – Tuesday, October 20, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-20.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-20.html</link>
     <description>U.S. Secretary of State Marco Rubio says India and the United States are very, very close to a trade deal. Speaking in Mumbai after talks with External Affairs Minister S. Jaishankar, Rubio said the two sides are about as close as you can be without an executed agreement, with a small number of items left to wrap up. He also welcomed what he called substantial progress by India in diversifying its…</description>
     <itunes:summary>U.S. Secretary of State Marco Rubio says India and the United States are very, very close to a trade deal. Speaking in Mumbai after talks with External Affairs Minister S. Jaishankar, Rubio said the two sides are about as close as you can be without an executed agreement, with a small number of items left to wrap up. He also welcomed what he called substantial progress by India in diversifying its…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-10-20</guid>
     <pubDate>Tue, 20 Oct 2026 06:47:00 -0700</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-20.mp3" length="1973647" type="audio/mpeg"/>
@@ -643,9 +740,11 @@
   </item>
   <item>
     <title>India News Today – Monday, October 19, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-19.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-19.html</link>
     <description>Police have arrested three men accused of firing at Bollywood actor Tiger Shroff&#x27;s car in Mumbai. The shooting happened at about seven on Sunday evening, as Shroff was leaving a football club in Juhu. The actor escaped without gunshot wounds, but his driver was hit in the hand. Mumbai&#x27;s Crime Branch tracked the suspects to a train headed for Jaipur, and Rajasthan police detained all three at Kota …</description>
     <itunes:summary>Police have arrested three men accused of firing at Bollywood actor Tiger Shroff&#x27;s car in Mumbai. The shooting happened at about seven on Sunday evening, as Shroff was leaving a football club in Juhu. The actor escaped without gunshot wounds, but his driver was hit in the hand. Mumbai&#x27;s Crime Branch tracked the suspects to a train headed for Jaipur, and Rajasthan police detained all three at Kota …</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-10-19</guid>
     <pubDate>Mon, 19 Oct 2026 06:47:00 -0700</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-19.mp3" length="2010950" type="audio/mpeg"/>
@@ -656,9 +755,11 @@
   </item>
   <item>
     <title>India News Today – Sunday, October 18, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-18.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-18.html</link>
     <description>Kolkata police have arrested seven people, including the secretary and vice president of the organizing committee, after a stampede at a Durga Puja pandal killed nineteen people and injured twenty-five. The crush happened on Saturday evening at the Chorbagan pandal in north Kolkata, when rain drove crowds inside and an announcement allegedly warned that the structure could collapse. Most of the de…</description>
     <itunes:summary>Kolkata police have arrested seven people, including the secretary and vice president of the organizing committee, after a stampede at a Durga Puja pandal killed nineteen people and injured twenty-five. The crush happened on Saturday evening at the Chorbagan pandal in north Kolkata, when rain drove crowds inside and an announcement allegedly warned that the structure could collapse. Most of the de…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-10-18</guid>
     <pubDate>Sun, 18 Oct 2026 06:47:00 -0700</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-18.mp3" length="2011890" type="audio/mpeg"/>
@@ -669,9 +770,11 @@
   </item>
   <item>
     <title>India News Today – Saturday, October 17, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-17.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-17.html</link>
     <description>Former Deputy Prime Minister L.K. Advani is in intensive care at Apollo Hospital in Delhi with a chest infection. The ninety-eight-year-old B.J.P. veteran was admitted on Friday evening. In a statement on Saturday, the hospital said his condition is stable and that he remains under close medical observation. Union Health Minister J.P. Nadda visited him on Saturday.</description>
     <itunes:summary>Former Deputy Prime Minister L.K. Advani is in intensive care at Apollo Hospital in Delhi with a chest infection. The ninety-eight-year-old B.J.P. veteran was admitted on Friday evening. In a statement on Saturday, the hospital said his condition is stable and that he remains under close medical observation. Union Health Minister J.P. Nadda visited him on Saturday.</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-10-17</guid>
     <pubDate>Sat, 17 Oct 2026 06:47:00 -0700</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-17.mp3" length="2019100" type="audio/mpeg"/>
@@ -682,9 +785,11 @@
   </item>
   <item>
     <title>India News Today – Friday, October 16, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-16.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-16.html</link>
     <description>Congress president Mallikarjun Kharge on Friday wrote to Prime Minister Narendra Modi urging an all-party meeting on the Centre&#x27;s delimitation proposals, and warning against any attempt to push through a far-reaching Constitutional Amendment Bill without wider consultation. In his letter, Kharge flagged what he called an unprecedented sixty-four-day delay in proroguing Parliament after the Monsoon…</description>
     <itunes:summary>Congress president Mallikarjun Kharge on Friday wrote to Prime Minister Narendra Modi urging an all-party meeting on the Centre&#x27;s delimitation proposals, and warning against any attempt to push through a far-reaching Constitutional Amendment Bill without wider consultation. In his letter, Kharge flagged what he called an unprecedented sixty-four-day delay in proroguing Parliament after the Monsoon…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-10-16</guid>
     <pubDate>Fri, 16 Oct 2026 06:47:00 -0700</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-16.mp3" length="2035087" type="audio/mpeg"/>
@@ -695,9 +800,11 @@
   </item>
   <item>
     <title>India News Today – Thursday, October 15, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-15.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-15.html</link>
     <description>The Supreme Court on Thursday issued notices on a series of petitions challenging the Election Commission&#x27;s Special Intensive Revision of voter rolls, and on the mass detentions of protesters and journalists in Delhi last week. Delhi Police told the court the detentions were preventive and lasted two to six hours. Separately, the Delhi High Court refused to stop the Cockroach Janta Party from hold…</description>
     <itunes:summary>The Supreme Court on Thursday issued notices on a series of petitions challenging the Election Commission&#x27;s Special Intensive Revision of voter rolls, and on the mass detentions of protesters and journalists in Delhi last week. Delhi Police told the court the detentions were preventive and lasted two to six hours. Separately, the Delhi High Court refused to stop the Cockroach Janta Party from hold…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-10-15</guid>
     <pubDate>Thu, 15 Oct 2026 06:47:00 -0700</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-15.mp3" length="2016906" type="audio/mpeg"/>
@@ -708,9 +815,11 @@
   </item>
   <item>
     <title>India News Today – Wednesday, October 14, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-14.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-14.html</link>
     <description>Opposition protests over India&#x27;s voter roll revision continued in Delhi on Wednesday. Student groups marched toward Jantar Mantar demanding the resignation of Chief Election Commissioner Gyanesh Kumar, while the Cockroach Janta Party called for a Tiranga march at Connaught Place on October sixteenth. Delhi Police have registered FIRs over Monday&#x27;s INDIA bloc protest march, citing lack of permissio…</description>
     <itunes:summary>Opposition protests over India&#x27;s voter roll revision continued in Delhi on Wednesday. Student groups marched toward Jantar Mantar demanding the resignation of Chief Election Commissioner Gyanesh Kumar, while the Cockroach Janta Party called for a Tiranga march at Connaught Place on October sixteenth. Delhi Police have registered FIRs over Monday&#x27;s INDIA bloc protest march, citing lack of permissio…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-10-14</guid>
     <pubDate>Wed, 14 Oct 2026 06:47:00 -0700</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-14.mp3" length="1985245" type="audio/mpeg"/>
@@ -721,12 +830,14 @@
   </item>
   <item>
     <title>India News Today – Tuesday, October 13, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-13.mp3</link>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-13.html</link>
     <description>Opposition leaders have taken their fight over India&#x27;s voter rolls to the Supreme Court. Lok Sabha Leader of Opposition Rahul Gandhi, Rajya Sabha Leader of Opposition Mallikarjun Kharge and other INDIA bloc leaders filed a joint petition challenging the Election Commission&#x27;s Special Intensive Revision of electoral rolls. They are asking the court to make the Commission publish, booth by booth, the…</description>
     <itunes:summary>Opposition leaders have taken their fight over India&#x27;s voter rolls to the Supreme Court. Lok Sabha Leader of Opposition Rahul Gandhi, Rajya Sabha Leader of Opposition Mallikarjun Kharge and other INDIA bloc leaders filed a joint petition challenging the Election Commission&#x27;s Special Intensive Revision of electoral rolls. They are asking the court to make the Commission publish, booth by booth, the…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
     <guid isPermaLink="false">india-news-now-2026-10-13</guid>
     <pubDate>Tue, 13 Oct 2026 06:47:00 -0700</pubDate>
-    <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-13.mp3" length="1719648" type="audio/mpeg"/>
+    <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-13.mp3" length="1720364" type="audio/mpeg"/>
     <itunes:duration>00:02:23</itunes:duration>
     <itunes:image href="https://tiwarishashank.github.io/india-news-now/cover-navy.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>

@@ -14,6 +14,7 @@ FEED_LANGUAGE="en"
 KEEP=60
 TITLE="India News Today"
 AUTHOR="India News Today"
+EMAIL="shashank.iitb@gmail.com"
 DESC=("Daily India news in a few minutes, every morning. India News Today is a quick news briefing on Indian politics, "
       "the economy, Sensex and Nifty markets, the rupee, Bollywood and entertainment, and cricket, made for busy listeners in India "
       "and the Indian diaspora in the US, UK, Canada and around the world. New episode daily. "
@@ -100,18 +101,49 @@ def add_jingle(voice,jingle,out,overlap=OVERLAP):
         "-map","[o]","-ar","44100","-ac","1","-b:a","96k",out],check=True)
 def hms(s): s=int(round(s)); return f"{s//3600:02d}:{s%3600//60:02d}:{s%60:02d}"
 def x(s): return html.escape(s,quote=True)
+def episode_mp3_url(date): return f"{BASE}episodes/{date}.mp3"
+def episode_page_url(date): return f"{BASE}episodes/{date}.html"
+def write_episode_pages(eps):
+    """Write a simple public HTML page per episode so item <link> is a webpage, not the MP3."""
+    dstdir=f"{REPO}/episodes"; os.makedirs(dstdir, exist_ok=True)
+    keep={e["date"] for e in eps}
+    for e in eps:
+        page=f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{x(e['title'])} — {x(TITLE)}</title>
+<link rel="alternate" type="application/rss+xml" title="{x(TITLE)}" href="{BASE}feed.xml">
+</head>
+<body>
+<p><a href="{BASE}">{x(TITLE)}</a></p>
+<h1>{x(e['title'])}</h1>
+<p>{x(e['description'])}</p>
+<audio controls preload="none" src="{episode_mp3_url(e['date'])}"></audio>
+<p>Narration is AI-generated using Microsoft Azure text-to-speech.</p>
+<p><a href="{BASE}feed.xml">RSS feed</a></p>
+</body>
+</html>
+"""
+        open(f"{dstdir}/{e['date']}.html","w",encoding="utf-8").write(page)
+    for name in os.listdir(dstdir):
+        if name.endswith(".html") and name[:-5] not in keep:
+            os.remove(f"{dstdir}/{name}")
 def build_feed(eps):
     now=format_datetime(datetime.datetime.now(datetime.timezone.utc))
     items=[]
     for e in eps:
         items.append(f"""  <item>
     <title>{x(e['title'])}</title>
-    <link>{BASE}episodes/{e['date']}.mp3</link>
+    <link>{episode_page_url(e['date'])}</link>
     <description>{x(e['description'])}</description>
     <itunes:summary>{x(e['description'])}</itunes:summary>
+    <author>{EMAIL} ({x(AUTHOR)})</author>
+    <itunes:author>{x(AUTHOR)}</itunes:author>
     <guid isPermaLink="false">india-news-now-{e['date']}</guid>
     <pubDate>{e['pubDate']}</pubDate>
-    <enclosure url="{BASE}episodes/{e['date']}.mp3" length="{e['length']}" type="audio/mpeg"/>
+    <enclosure url="{episode_mp3_url(e['date'])}" length="{e['length']}" type="audio/mpeg"/>
     <itunes:duration>{e['duration']}</itunes:duration>
     <itunes:image href="{BASE}cover-navy.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
@@ -129,7 +161,8 @@ def build_feed(eps):
   <copyright>© {datetime.date.today().year} Shashank Tiwari</copyright>
   <lastBuildDate>{now}</lastBuildDate>
   <itunes:author>{x(AUTHOR)}</itunes:author>
-  <itunes:owner><itunes:name>{x(AUTHOR)}</itunes:name><itunes:email>shashank.iitb@gmail.com</itunes:email></itunes:owner>
+  <managingEditor>{EMAIL} ({x(AUTHOR)})</managingEditor>
+  <itunes:owner><itunes:name>{x(AUTHOR)}</itunes:name><itunes:email>{EMAIL}</itunes:email></itunes:owner>
   <itunes:image href="{BASE}cover-navy.jpg"/>
   <image><url>{BASE}cover-navy.jpg</url><title>{x(TITLE)}</title><link>{BASE}</link></image>
   <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
@@ -180,12 +213,12 @@ def main():
             p=f"{td}/p{i}.mp3"; tts(ssml(c),p); parts.append(p)
         if use_signoff:
             sil=f"{td}/sil.mp3"
-            subprocess.run(["ffmpeg","-y","-loglevel","error","-f","lavfi","-i","anullsrc=r=24000:cl=mono","-t","0.7","-ar","24000","-ac","1","-b:a","96k",sil],check=True)
+            subprocess.run(["ffmpeg","-y","-loglevel","error","-f","lavfi","-i","anullsrc=r=44100:cl=mono","-t","0.7","-ar","44100","-ac","1","-b:a","96k",sil],check=True)
             parts+= [sil,SIGNOFF]; print("fixed sign-off take appended")
         if len(parts)==1: shutil.copy(parts[0],mp3)
         else:
             open(f"{td}/l.txt","w").write("".join(f"file '{p}'\n" for p in parts))
-            subprocess.run(["ffmpeg","-y","-loglevel","error","-f","concat","-safe","0","-i",f"{td}/l.txt","-ar","24000","-ac","1","-b:a","96k",mp3],check=True)
+            subprocess.run(["ffmpeg","-y","-loglevel","error","-f","concat","-safe","0","-i",f"{td}/l.txt","-ar","44100","-ac","1","-b:a","96k",mp3],check=True)
         if os.path.exists(JINGLE):
             v=f"{td}/voice.mp3"; shutil.move(mp3,v); add_jingle(v,JINGLE,mp3); print("jingle added")
     dur=duration(mp3)
@@ -206,14 +239,16 @@ def main():
     eps.sort(key=lambda e:e["date"],reverse=True)
     keep,old=eps[:KEEP],eps[KEEP:]
     for e in old:
-        for f in (f"{REPO}/episodes/{e['date']}.mp3",f"{REPO}/scripts/{e['date']}.txt"):
+        for f in (f"{REPO}/episodes/{e['date']}.mp3",f"{REPO}/scripts/{e['date']}.txt",f"{REPO}/episodes/{e['date']}.html"):
             if os.path.exists(f): os.remove(f)
     keepd={e["date"] for e in keep}
     for f in os.listdir(f"{REPO}/episodes"):
         if f.endswith(".mp3") and f[:-4] not in keepd: os.remove(f"{REPO}/episodes/{f}")
+        if f.endswith(".html") and f[:-5] not in keepd: os.remove(f"{REPO}/episodes/{f}")
     json.dump(keep,open(mf,"w"),indent=1,ensure_ascii=False)
     open(f"{REPO}/feed.xml","w",encoding="utf-8").write(build_feed(keep))
     import xml.dom.minidom; xml.dom.minidom.parse(f"{REPO}/feed.xml")
+    write_episode_pages(keep)
     if not os.path.exists(f"{REPO}/.nojekyll"): open(f"{REPO}/.nojekyll","w").close()
     if a.no_push: print("built",mp3); return
     sh("git","add","-A")
