@@ -21,8 +21,7 @@ EMAIL="shashank.iitb@gmail.com"
 DESC=("Daily India news in a few minutes, every morning. India News Today is a quick news briefing on Indian politics, "
       "the economy, Sensex and Nifty markets, the rupee, Bollywood and entertainment, and cricket, made for busy listeners in India "
       "and the Indian diaspora in the US, UK, Canada and around the world. New episode daily. "
-      "Nisha is an AI-voiced newsreader; stories are researched and checked by an AI assistant from reputable Indian news outlets. "
-      "Narration is AI-generated using Microsoft Azure text-to-speech.")
+      "Nisha is an AI-voiced newsreader; stories are researched and checked by an AI assistant from reputable Indian news outlets.")
 ORD=["","first","second","third","fourth","fifth","sixth","seventh","eighth","ninth","tenth","eleventh","twelfth","thirteenth","fourteenth","fifteenth","sixteenth","seventeenth","eighteenth","nineteenth","twentieth","twenty-first","twenty-second","twenty-third","twenty-fourth","twenty-fifth","twenty-sixth","twenty-seventh","twenty-eighth","twenty-ninth","thirtieth","thirty-first"]
 MONTHS={"jan":"January","feb":"February","mar":"March","apr":"April","may":"May","jun":"June","jul":"July","aug":"August","sep":"September","sept":"September","oct":"October","nov":"November","dec":"December"}
 def smooth_title_pauses(t):
@@ -124,7 +123,7 @@ def write_episode_pages(eps):
 <h1>{x(e['title'])}</h1>
 <p>{x(e['description'])}</p>
 <audio controls preload="none" src="{episode_mp3_url(e['date'])}"></audio>
-<p>Narration is AI-generated using Microsoft Azure text-to-speech.</p>
+<p>Narration is AI-generated.</p>
 <p><a href="{BASE}feed.xml">RSS feed</a></p>
 </body>
 </html>
