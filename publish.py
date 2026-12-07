@@ -17,7 +17,8 @@ AUTHOR="India News Today"
 DESC=("Daily India news in a few minutes, every morning. India News Today is a quick news briefing on Indian politics, "
       "the economy, Sensex and Nifty markets, the rupee, Bollywood and entertainment, and cricket, made for busy listeners in India "
       "and the Indian diaspora in the US, UK, Canada and around the world. New episode daily. "
-      "Nisha is an AI-voiced newsreader; stories are researched and checked by an AI assistant from reputable Indian news outlets.")
+      "Nisha is an AI-voiced newsreader; stories are researched and checked by an AI assistant from reputable Indian news outlets. "
+      "Narration is AI-generated using Microsoft Azure text-to-speech.")
 ORD=["","first","second","third","fourth","fifth","sixth","seventh","eighth","ninth","tenth","eleventh","twelfth","thirteenth","fourteenth","fifteenth","sixteenth","seventeenth","eighteenth","nineteenth","twentieth","twenty-first","twenty-second","twenty-third","twenty-fourth","twenty-fifth","twenty-sixth","twenty-seventh","twenty-eighth","twenty-ninth","thirtieth","thirty-first"]
 MONTHS={"jan":"January","feb":"February","mar":"March","apr":"April","may":"May","jun":"June","jul":"July","aug":"August","sep":"September","sept":"September","oct":"October","nov":"November","dec":"December"}
 def smooth_title_pauses(t):
@@ -105,12 +106,14 @@ def build_feed(eps):
     for e in eps:
         items.append(f"""  <item>
     <title>{x(e['title'])}</title>
+    <link>{BASE}episodes/{e['date']}.mp3</link>
     <description>{x(e['description'])}</description>
     <itunes:summary>{x(e['description'])}</itunes:summary>
     <guid isPermaLink="false">india-news-now-{e['date']}</guid>
     <pubDate>{e['pubDate']}</pubDate>
     <enclosure url="{BASE}episodes/{e['date']}.mp3" length="{e['length']}" type="audio/mpeg"/>
     <itunes:duration>{e['duration']}</itunes:duration>
+    <itunes:image href="{BASE}cover-navy.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:explicit>false</itunes:explicit>
   </item>""")
@@ -132,6 +135,7 @@ def build_feed(eps):
   <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <!-- Synthetic voice: Nisha (Microsoft Azure text-to-speech, en-IN-Aarti DragonHD). -->
 {chr(10).join(items)}
 </channel>
 </rss>
