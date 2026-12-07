@@ -11,6 +11,9 @@ VOICE="en-IN-Aarti:DragonHDLatestNeural"
 # "en-in" is not on it, and the TrueFans / Podcasting 2.0 index rejects the feed
 # ("Provided language is not supported"). Keep plain "en"; the TTS voice stays en-IN.
 FEED_LANGUAGE="en"
+# ---- CONFIG: speaking speed. 1.00 = natural pace (current default), 1.10 = 10% faster. Applied with ffmpeg atempo (no pitch shift)
+# ---- to the spoken part only (not the jingle or the fixed sign-off take). SSML <prosody rate> is not used: Dragon HD only partly honors it.
+SPEED=1.00
 KEEP=60
 TITLE="India News Today"
 AUTHOR="India News Today"
@@ -211,10 +214,19 @@ def main():
             speak=paras[:-1]+([rest] if rest else [])
         for i,c in enumerate(chunks(speak)):
             p=f"{td}/p{i}.mp3"; tts(ssml(c),p); parts.append(p)
+        n_voice=len(parts)
         if use_signoff:
             sil=f"{td}/sil.mp3"
             subprocess.run(["ffmpeg","-y","-loglevel","error","-f","lavfi","-i","anullsrc=r=44100:cl=mono","-t","0.7","-ar","44100","-ac","1","-b:a","96k",sil],check=True)
             parts+= [sil,SIGNOFF]; print("fixed sign-off take appended")
+        if SPEED!=1.0 and parts:
+            fast=[]
+            for i,p in enumerate(parts[:n_voice]):
+                q=f"{td}/fast{i}.mp3"
+                subprocess.run(["ffmpeg","-y","-loglevel","error","-i",p,"-filter:a",f"aresample=44100,aformat=channel_layouts=mono,atempo={SPEED:.4f}","-ar","44100","-ac","1","-b:a","96k",q],check=True)
+                fast.append(q)
+            fast+=parts[n_voice:]   # silence + fixed sign-off take stay at their recorded speed
+            parts=fast; print(f"speed x{SPEED:.2f} applied to the voice (atempo)")
         if len(parts)==1: shutil.copy(parts[0],mp3)
         else:
             open(f"{td}/l.txt","w").write("".join(f"file '{p}'\n" for p in parts))
