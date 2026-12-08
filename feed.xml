@@ -8,7 +8,7 @@
   <itunes:summary>Daily India news in a few minutes, every morning. India News Today is a quick news briefing on Indian politics, the economy, Sensex and Nifty markets, the rupee, Bollywood and entertainment, and cricket, made for busy listeners in India and the Indian diaspora in the US, UK, Canada and around the world. New episode daily. Nisha is an AI-voiced newsreader; stories are researched and checked by an AI assistant from reputable Indian news outlets.</itunes:summary>
   <language>en</language>
   <copyright>© 2026 Shashank Tiwari</copyright>
-  <lastBuildDate>Mon, 07 Dec 2026 14:55:52 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 14:55:31 +0000</lastBuildDate>
   <itunes:author>India News Today</itunes:author>
   <managingEditor>shashank.iitb@gmail.com (India News Today)</managingEditor>
   <itunes:owner><itunes:name>India News Today</itunes:name><itunes:email>shashank.iitb@gmail.com</itunes:email></itunes:owner>
@@ -18,6 +18,21 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <!-- Synthetic voice: Nisha (Microsoft Azure text-to-speech, en-IN-Aarti DragonHD). -->
+  <item>
+    <title>Bihar boat tragedy, Nipah in Telangana, Gukesh wins game 11 | Tue, Dec 8</title>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-12-08.html</link>
+    <description>In Bihar, at least nine people, including five children, drowned when a country boat capsized in the Sone river in Rohtas district on Tuesday afternoon. Officials say the boat, carrying around twenty-one women and children, lost its balance in strong currents about twenty metres from the shore. Seven people are still missing, and disaster response teams and local divers are searching.</description>
+    <itunes:summary>In Bihar, at least nine people, including five children, drowned when a country boat capsized in the Sone river in Rohtas district on Tuesday afternoon. Officials say the boat, carrying around twenty-one women and children, lost its balance in strong currents about twenty metres from the shore. Seven people are still missing, and disaster response teams and local divers are searching.</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
+    <guid isPermaLink="false">india-news-now-2026-12-08</guid>
+    <pubDate>Tue, 08 Dec 2026 06:47:00 -0800</pubDate>
+    <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-12-08.mp3" length="2712808" type="audio/mpeg"/>
+    <itunes:duration>00:03:46</itunes:duration>
+    <itunes:image href="https://tiwarishashank.github.io/india-news-now/cover-navy.jpg"/>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Six states ratify delimitation amendment, Sensex rises on IT rally | Mon, Dec 7</title>
     <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-12-07.html</link>
