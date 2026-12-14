@@ -8,7 +8,7 @@
   <itunes:summary>Daily India news in a few minutes, every morning. India News Today is a quick news briefing on Indian politics, the economy, Sensex and Nifty markets, the rupee, Bollywood and entertainment, and cricket, made for busy listeners in India and the Indian diaspora in the US, UK, Canada and around the world. New episode daily. Nisha is an AI-voiced newsreader; stories are researched and checked by an AI assistant from reputable Indian news outlets.</itunes:summary>
   <language>en</language>
   <copyright>© 2026 Shashank Tiwari</copyright>
-  <lastBuildDate>Sun, 13 Dec 2026 14:58:02 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 14:50:45 +0000</lastBuildDate>
   <itunes:author>India News Today</itunes:author>
   <managingEditor>shashank.iitb@gmail.com (India News Today)</managingEditor>
   <itunes:owner><itunes:name>India News Today</itunes:name><itunes:email>shashank.iitb@gmail.com</itunes:email></itunes:owner>
@@ -18,6 +18,21 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <!-- Synthetic voice: Nisha (Microsoft Azure text-to-speech, en-IN-Aarti DragonHD). -->
+  <item>
+    <title>Modi meets Trump at G20 in Miami, Bengal coal mine blast | Mon, Dec 14</title>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-12-14.html</link>
+    <description>Prime Minister Narendra Modi meets President Donald Trump in Miami on Monday afternoon, on the sidelines of the G twenty summit. Trump says the two countries are getting very close to a trade deal. But Commerce Secretary Rajesh Agrawal says no deal will be signed at the meeting, even if a framework is announced, because U S tariffs are not yet final. A proposed twenty-five percent tariff on Indian…</description>
+    <itunes:summary>Prime Minister Narendra Modi meets President Donald Trump in Miami on Monday afternoon, on the sidelines of the G twenty summit. Trump says the two countries are getting very close to a trade deal. But Commerce Secretary Rajesh Agrawal says no deal will be signed at the meeting, even if a framework is announced, because U S tariffs are not yet final. A proposed twenty-five percent tariff on Indian…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
+    <guid isPermaLink="false">india-news-now-2026-12-14</guid>
+    <pubDate>Mon, 14 Dec 2026 06:47:00 -0800</pubDate>
+    <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-12-14.mp3" length="2569866" type="audio/mpeg"/>
+    <itunes:duration>00:03:34</itunes:duration>
+    <itunes:image href="https://tiwarishashank.github.io/india-news-now/cover-navy.jpg"/>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>India, Canada seal trade deal; Kohli, Rohit tons vs Sri Lanka | Sun, Dec 13</title>
     <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-12-13.html</link>
@@ -899,21 +914,6 @@
     <pubDate>Fri, 16 Oct 2026 06:47:00 -0700</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-16.mp3" length="2035087" type="audio/mpeg"/>
     <itunes:duration>00:02:50</itunes:duration>
-    <itunes:image href="https://tiwarishashank.github.io/india-news-now/cover-navy.jpg"/>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>India News Today – Thursday, October 15, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-15.html</link>
-    <description>The Supreme Court on Thursday issued notices on a series of petitions challenging the Election Commission&#x27;s Special Intensive Revision of voter rolls, and on the mass detentions of protesters and journalists in Delhi last week. Delhi Police told the court the detentions were preventive and lasted two to six hours. Separately, the Delhi High Court refused to stop the Cockroach Janta Party from hold…</description>
-    <itunes:summary>The Supreme Court on Thursday issued notices on a series of petitions challenging the Election Commission&#x27;s Special Intensive Revision of voter rolls, and on the mass detentions of protesters and journalists in Delhi last week. Delhi Police told the court the detentions were preventive and lasted two to six hours. Separately, the Delhi High Court refused to stop the Cockroach Janta Party from hold…</itunes:summary>
-    <author>shashank.iitb@gmail.com (India News Today)</author>
-    <itunes:author>India News Today</itunes:author>
-    <guid isPermaLink="false">india-news-now-2026-10-15</guid>
-    <pubDate>Thu, 15 Oct 2026 06:47:00 -0700</pubDate>
-    <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-15.mp3" length="2016906" type="audio/mpeg"/>
-    <itunes:duration>00:02:48</itunes:duration>
     <itunes:image href="https://tiwarishashank.github.io/india-news-now/cover-navy.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:explicit>false</itunes:explicit>
