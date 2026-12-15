@@ -8,7 +8,7 @@
   <itunes:summary>Daily India news in a few minutes, every morning. India News Today is a quick news briefing on Indian politics, the economy, Sensex and Nifty markets, the rupee, Bollywood and entertainment, and cricket, made for busy listeners in India and the Indian diaspora in the US, UK, Canada and around the world. New episode daily. Nisha is an AI-voiced newsreader; stories are researched and checked by an AI assistant from reputable Indian news outlets.</itunes:summary>
   <language>en</language>
   <copyright>© 2026 Shashank Tiwari</copyright>
-  <lastBuildDate>Mon, 14 Dec 2026 14:50:45 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 14:59:12 +0000</lastBuildDate>
   <itunes:author>India News Today</itunes:author>
   <managingEditor>shashank.iitb@gmail.com (India News Today)</managingEditor>
   <itunes:owner><itunes:name>India News Today</itunes:name><itunes:email>shashank.iitb@gmail.com</itunes:email></itunes:owner>
@@ -18,6 +18,21 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <!-- Synthetic voice: Nisha (Microsoft Azure text-to-speech, en-IN-Aarti DragonHD). -->
+  <item>
+    <title>India US trade deal sets 17% tariff, Modi meets Trump at G20 | Tue, Dec 15</title>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-12-15.html</link>
+    <description>India and the United States say they have reached a substantial conclusion of talks on an interim trade agreement. Prime Minister Narendra Modi and President Donald Trump announced it in Doral, Florida, on the sidelines of the G twenty summit, as Commerce Minister Piyush Goyal and U S Trade Representative Jamieson Greer signed a document. The Indian Express reports that eligible Indian goods will …</description>
+    <itunes:summary>India and the United States say they have reached a substantial conclusion of talks on an interim trade agreement. Prime Minister Narendra Modi and President Donald Trump announced it in Doral, Florida, on the sidelines of the G twenty summit, as Commerce Minister Piyush Goyal and U S Trade Representative Jamieson Greer signed a document. The Indian Express reports that eligible Indian goods will …</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
+    <guid isPermaLink="false">india-news-now-2026-12-15</guid>
+    <pubDate>Tue, 15 Dec 2026 06:47:00 -0800</pubDate>
+    <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-12-15.mp3" length="2447613" type="audio/mpeg"/>
+    <itunes:duration>00:03:24</itunes:duration>
+    <itunes:image href="https://tiwarishashank.github.io/india-news-now/cover-navy.jpg"/>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Modi meets Trump at G20 in Miami, Bengal coal mine blast | Mon, Dec 14</title>
     <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-12-14.html</link>
@@ -899,21 +914,6 @@
     <pubDate>Sat, 17 Oct 2026 06:47:00 -0700</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-17.mp3" length="2019100" type="audio/mpeg"/>
     <itunes:duration>00:02:48</itunes:duration>
-    <itunes:image href="https://tiwarishashank.github.io/india-news-now/cover-navy.jpg"/>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>India News Today – Friday, October 16, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-16.html</link>
-    <description>Congress president Mallikarjun Kharge on Friday wrote to Prime Minister Narendra Modi urging an all-party meeting on the Centre&#x27;s delimitation proposals, and warning against any attempt to push through a far-reaching Constitutional Amendment Bill without wider consultation. In his letter, Kharge flagged what he called an unprecedented sixty-four-day delay in proroguing Parliament after the Monsoon…</description>
-    <itunes:summary>Congress president Mallikarjun Kharge on Friday wrote to Prime Minister Narendra Modi urging an all-party meeting on the Centre&#x27;s delimitation proposals, and warning against any attempt to push through a far-reaching Constitutional Amendment Bill without wider consultation. In his letter, Kharge flagged what he called an unprecedented sixty-four-day delay in proroguing Parliament after the Monsoon…</itunes:summary>
-    <author>shashank.iitb@gmail.com (India News Today)</author>
-    <itunes:author>India News Today</itunes:author>
-    <guid isPermaLink="false">india-news-now-2026-10-16</guid>
-    <pubDate>Fri, 16 Oct 2026 06:47:00 -0700</pubDate>
-    <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-16.mp3" length="2035087" type="audio/mpeg"/>
-    <itunes:duration>00:02:50</itunes:duration>
     <itunes:image href="https://tiwarishashank.github.io/india-news-now/cover-navy.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:explicit>false</itunes:explicit>
