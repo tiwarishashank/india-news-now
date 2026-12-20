@@ -8,7 +8,7 @@
   <itunes:summary>Daily India news in a few minutes, every morning. India News Today is a quick news briefing on Indian politics, the economy, Sensex and Nifty markets, the rupee, Bollywood and entertainment, and cricket, made for busy listeners in India and the Indian diaspora in the US, UK, Canada and around the world. New episode daily. Nisha is an AI-voiced newsreader; stories are researched and checked by an AI assistant from reputable Indian news outlets.</itunes:summary>
   <language>en</language>
   <copyright>© 2026 Shashank Tiwari</copyright>
-  <lastBuildDate>Sat, 19 Dec 2026 14:55:29 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 14:55:46 +0000</lastBuildDate>
   <itunes:author>India News Today</itunes:author>
   <managingEditor>shashank.iitb@gmail.com (India News Today)</managingEditor>
   <itunes:owner><itunes:name>India News Today</itunes:name><itunes:email>shashank.iitb@gmail.com</itunes:email></itunes:owner>
@@ -18,6 +18,21 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <!-- Synthetic voice: Nisha (Microsoft Azure text-to-speech, en-IN-Aarti DragonHD). -->
+  <item>
+    <title>Bank of Maharashtra Rs 92.5 Cr Hack, Gill-Kohli Seal ODI Series | Sun, Dec 20</title>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-12-20.html</link>
+    <description>Hackers have siphoned ninety-two point five crore rupees from Bank of Maharashtra after breaching its MahaPay corporate payment portal between December fourteenth and December seventeenth. The Indian Express reports that attackers manipulated the system&#x27;s one-time password and maker-checker controls to push through more than one thousand one hundred transfers to fifty-seven beneficiary accounts. E…</description>
+    <itunes:summary>Hackers have siphoned ninety-two point five crore rupees from Bank of Maharashtra after breaching its MahaPay corporate payment portal between December fourteenth and December seventeenth. The Indian Express reports that attackers manipulated the system&#x27;s one-time password and maker-checker controls to push through more than one thousand one hundred transfers to fifty-seven beneficiary accounts. E…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
+    <guid isPermaLink="false">india-news-now-2026-12-20</guid>
+    <pubDate>Sun, 20 Dec 2026 06:47:00 -0800</pubDate>
+    <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-12-20.mp3" length="2959508" type="audio/mpeg"/>
+    <itunes:duration>00:04:07</itunes:duration>
+    <itunes:image href="https://tiwarishashank.github.io/india-news-now/cover-navy.jpg"/>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Sonia Gandhi FIR over voter list, Gill hundred in 3rd ODI | Sat, Dec 19</title>
     <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-12-19.html</link>
@@ -899,21 +914,6 @@
     <pubDate>Thu, 22 Oct 2026 06:47:00 -0700</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-22.mp3" length="1994649" type="audio/mpeg"/>
     <itunes:duration>00:02:46</itunes:duration>
-    <itunes:image href="https://tiwarishashank.github.io/india-news-now/cover-navy.jpg"/>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>India News Today – Wednesday, October 21, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-21.html</link>
-    <description>U.S. Secretary of State Marco Rubio visited Jamnagar, Gujarat, on Wednesday, touring Reliance&#x27;s refinery complex. Rubio said India is one of the few places in the world that can refine Venezuela&#x27;s heavy crude, and called energy diversification a shared goal. In an interview with The Indian Express, he said a trade deal is weeks, not months, away, with ninety-nine percent of the work done. Presiden…</description>
-    <itunes:summary>U.S. Secretary of State Marco Rubio visited Jamnagar, Gujarat, on Wednesday, touring Reliance&#x27;s refinery complex. Rubio said India is one of the few places in the world that can refine Venezuela&#x27;s heavy crude, and called energy diversification a shared goal. In an interview with The Indian Express, he said a trade deal is weeks, not months, away, with ninety-nine percent of the work done. Presiden…</itunes:summary>
-    <author>shashank.iitb@gmail.com (India News Today)</author>
-    <itunes:author>India News Today</itunes:author>
-    <guid isPermaLink="false">india-news-now-2026-10-21</guid>
-    <pubDate>Wed, 21 Oct 2026 06:47:00 -0700</pubDate>
-    <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-21.mp3" length="2007502" type="audio/mpeg"/>
-    <itunes:duration>00:02:47</itunes:duration>
     <itunes:image href="https://tiwarishashank.github.io/india-news-now/cover-navy.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:explicit>false</itunes:explicit>
