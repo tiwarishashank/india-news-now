@@ -59,8 +59,13 @@ def pronounce(t):
             return f'<phoneme alphabet="ipa" ph="{r["ipa"]}">{m.group(0)}</phoneme>'
         t=re.sub(rf"(?<![<\w]){re.escape(r['word'])}\b",f,t,flags=re.I)
     return t
+def dehyphen(t):
+    """A hyphen between a letter and a digit (Under-19, H-1B, 19-year) can make Aarti HD pause mid-phrase.
+    Speak it as a space instead, before pronunciation rules run (so hyphenated aliases stay intact)."""
+    t=re.sub(r"(?<=[A-Za-z])[-\u2010-\u2015](?=[0-9])"," ",t)
+    return re.sub(r"(?<=[0-9])[-\u2010-\u2015](?=[A-Za-z])"," ",t)
 def ssml(paras):
-    body='<break time="700ms"/>'.join(pronounce(html.escape(p,quote=False)) for p in paras)
+    body='<break time="700ms"/>'.join(pronounce(dehyphen(html.escape(p,quote=False))) for p in paras)
     return ('<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="en-IN">'
             f'<voice name="{VOICE}" parameters="enhancePronunciation=true">{body}</voice></speak>')
 def speech_key():
