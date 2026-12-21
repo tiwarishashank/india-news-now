@@ -8,7 +8,7 @@
   <itunes:summary>Daily India news in a few minutes, every morning. India News Today is a quick news briefing on Indian politics, the economy, Sensex and Nifty markets, the rupee, Bollywood and entertainment, and cricket, made for busy listeners in India and the Indian diaspora in the US, UK, Canada and around the world. New episode daily. Nisha is an AI-voiced newsreader; stories are researched and checked by an AI assistant from reputable Indian news outlets.</itunes:summary>
   <language>en</language>
   <copyright>© 2026 Shashank Tiwari</copyright>
-  <lastBuildDate>Sun, 20 Dec 2026 14:57:11 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 14:58:08 +0000</lastBuildDate>
   <itunes:author>India News Today</itunes:author>
   <managingEditor>shashank.iitb@gmail.com (India News Today)</managingEditor>
   <itunes:owner><itunes:name>India News Today</itunes:name><itunes:email>shashank.iitb@gmail.com</itunes:email></itunes:owner>
@@ -18,6 +18,21 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <!-- Synthetic voice: Nisha (Microsoft Azure text-to-speech, en-IN-Aarti DragonHD). -->
+  <item>
+    <title>Parliament winter session opens, Delhi bus crash kills 7 | Mon, Dec 21</title>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-12-21.html</link>
+    <description>Parliament&#x27;s ten-day winter session opened on Monday amid noisy opposition protests over tribal rights in Chhattisgarh and voter roll revisions, forcing both Houses to adjourn for the day. Before the adjournments, Finance Minister Nirmala Sitharaman introduced three G S T amendment bills and moved the Corporate Laws Amendment Bill in the Lok Sabha. Addressing both Houses, Commerce Minister Piyush …</description>
+    <itunes:summary>Parliament&#x27;s ten-day winter session opened on Monday amid noisy opposition protests over tribal rights in Chhattisgarh and voter roll revisions, forcing both Houses to adjourn for the day. Before the adjournments, Finance Minister Nirmala Sitharaman introduced three G S T amendment bills and moved the Corporate Laws Amendment Bill in the Lok Sabha. Addressing both Houses, Commerce Minister Piyush …</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
+    <guid isPermaLink="false">india-news-now-2026-12-21</guid>
+    <pubDate>Mon, 21 Dec 2026 06:47:00 -0800</pubDate>
+    <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-12-21.mp3" length="2588674" type="audio/mpeg"/>
+    <itunes:duration>00:03:36</itunes:duration>
+    <itunes:image href="https://tiwarishashank.github.io/india-news-now/cover-navy.jpg"/>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Bank of Maharashtra Rs 92.5 Cr Hack, Gill-Kohli Seal ODI Series | Sun, Dec 20</title>
     <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-12-20.html</link>
@@ -899,21 +914,6 @@
     <pubDate>Fri, 23 Oct 2026 06:47:00 -0700</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-23.mp3" length="2052955" type="audio/mpeg"/>
     <itunes:duration>00:02:51</itunes:duration>
-    <itunes:image href="https://tiwarishashank.github.io/india-news-now/cover-navy.jpg"/>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>India News Today – Thursday, October 22, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-22.html</link>
-    <description>An Indian national was killed and two others were injured in an attack on Dammam airport in Saudi Arabia, officials said on Thursday. It came a day after another Indian was hurt in a drone attack on the kingdom&#x27;s Shaybah oilfield, amid a wave of strikes by Yemen&#x27;s Houthi rebels on Saudi infrastructure. The Indian Embassy has urged Indians in Saudi Arabia to stay alert, follow local instructions, a…</description>
-    <itunes:summary>An Indian national was killed and two others were injured in an attack on Dammam airport in Saudi Arabia, officials said on Thursday. It came a day after another Indian was hurt in a drone attack on the kingdom&#x27;s Shaybah oilfield, amid a wave of strikes by Yemen&#x27;s Houthi rebels on Saudi infrastructure. The Indian Embassy has urged Indians in Saudi Arabia to stay alert, follow local instructions, a…</itunes:summary>
-    <author>shashank.iitb@gmail.com (India News Today)</author>
-    <itunes:author>India News Today</itunes:author>
-    <guid isPermaLink="false">india-news-now-2026-10-22</guid>
-    <pubDate>Thu, 22 Oct 2026 06:47:00 -0700</pubDate>
-    <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-22.mp3" length="1994649" type="audio/mpeg"/>
-    <itunes:duration>00:02:46</itunes:duration>
     <itunes:image href="https://tiwarishashank.github.io/india-news-now/cover-navy.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:explicit>false</itunes:explicit>
