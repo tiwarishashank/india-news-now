@@ -8,7 +8,7 @@
   <itunes:summary>Daily India news in a few minutes, every morning. India News Today is a quick news briefing on Indian politics, the economy, Sensex and Nifty markets, the rupee, Bollywood and entertainment, and cricket, made for busy listeners in India and the Indian diaspora in the US, UK, Canada and around the world. New episode daily. Nisha is an AI-voiced newsreader; stories are researched and checked by an AI assistant from reputable Indian news outlets.</itunes:summary>
   <language>en</language>
   <copyright>© 2026 Shashank Tiwari</copyright>
-  <lastBuildDate>Fri, 25 Dec 2026 14:51:36 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 14:57:04 +0000</lastBuildDate>
   <itunes:author>India News Today</itunes:author>
   <managingEditor>shashank.iitb@gmail.com (India News Today)</managingEditor>
   <itunes:owner><itunes:name>India News Today</itunes:name><itunes:email>shashank.iitb@gmail.com</itunes:email></itunes:owner>
@@ -18,6 +18,21 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <!-- Synthetic voice: Nisha (Microsoft Azure text-to-speech, en-IN-Aarti DragonHD). -->
+  <item>
+    <title>Kashmir avalanches kill nine, BJP-SAD wins Chandigarh polls | Sat, Dec 26</title>
+    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-12-26.html</link>
+    <description>At least nine people were killed in avalanches and a rockfall across Kashmir and Ladakh on Saturday amid heavy snowfall, The Hindu reports. Three bodies were recovered after a pre-dawn avalanche buried houses in Bandipora&#x27;s Tulail area in north Kashmir, where a seven-year-old girl remains missing, while two people died in an avalanche in Ladakh. Separately, four people were killed when a falling b…</description>
+    <itunes:summary>At least nine people were killed in avalanches and a rockfall across Kashmir and Ladakh on Saturday amid heavy snowfall, The Hindu reports. Three bodies were recovered after a pre-dawn avalanche buried houses in Bandipora&#x27;s Tulail area in north Kashmir, where a seven-year-old girl remains missing, while two people died in an avalanche in Ladakh. Separately, four people were killed when a falling b…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today)</author>
+    <itunes:author>India News Today</itunes:author>
+    <guid isPermaLink="false">india-news-now-2026-12-26</guid>
+    <pubDate>Sat, 26 Dec 2026 06:47:00 -0800</pubDate>
+    <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-12-26.mp3" length="2635067" type="audio/mpeg"/>
+    <itunes:duration>00:03:40</itunes:duration>
+    <itunes:image href="https://tiwarishashank.github.io/india-news-now/cover-navy.jpg"/>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Sheikh Hasina sets Dec 28 return, India seal T20I series | Fri, Dec 25</title>
     <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-12-25.html</link>
@@ -899,21 +914,6 @@
     <pubDate>Wed, 28 Oct 2026 06:47:00 -0700</pubDate>
     <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-28.mp3" length="2051074" type="audio/mpeg"/>
     <itunes:duration>00:02:51</itunes:duration>
-    <itunes:image href="https://tiwarishashank.github.io/india-news-now/cover-navy.jpg"/>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>India News Today – Tuesday, October 27, 2026</title>
-    <link>https://tiwarishashank.github.io/india-news-now/episodes/2026-10-27.html</link>
-    <description>Cyclone Arnab is closing in on India&#x27;s east coast. The India Meteorological Department says the very severe cyclonic storm was about one hundred and forty kilometers from Kakinada on Tuesday afternoon, and is expected to cross the Andhra Pradesh coast just south of Yanam by Wednesday forenoon, with winds gusting to one hundred and fifty kilometers an hour. A storm surge of one to two meters could …</description>
-    <itunes:summary>Cyclone Arnab is closing in on India&#x27;s east coast. The India Meteorological Department says the very severe cyclonic storm was about one hundred and forty kilometers from Kakinada on Tuesday afternoon, and is expected to cross the Andhra Pradesh coast just south of Yanam by Wednesday forenoon, with winds gusting to one hundred and fifty kilometers an hour. A storm surge of one to two meters could …</itunes:summary>
-    <author>shashank.iitb@gmail.com (India News Today)</author>
-    <itunes:author>India News Today</itunes:author>
-    <guid isPermaLink="false">india-news-now-2026-10-27</guid>
-    <pubDate>Tue, 27 Oct 2026 06:47:00 -0700</pubDate>
-    <enclosure url="https://tiwarishashank.github.io/india-news-now/episodes/2026-10-27.mp3" length="2005621" type="audio/mpeg"/>
-    <itunes:duration>00:02:47</itunes:duration>
     <itunes:image href="https://tiwarishashank.github.io/india-news-now/cover-navy.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:explicit>false</itunes:explicit>
