@@ -61,9 +61,11 @@ def pronounce(t):
     return t
 def dehyphen(t):
     """A hyphen between a letter and a digit (Under-19, H-1B, 19-year) can make Aarti HD pause mid-phrase.
-    Speak it as a space instead, before pronunciation rules run (so hyphenated aliases stay intact)."""
+    Also drop hyphens in twenty-second / thirty-second so Aarti HD stresses the first syllable of 'second'.
+    Speak them as spaces before pronunciation rules run (so hyphenated aliases stay intact)."""
     t=re.sub(r"(?<=[A-Za-z])[-\u2010-\u2015](?=[0-9])"," ",t)
-    return re.sub(r"(?<=[0-9])[-\u2010-\u2015](?=[A-Za-z])"," ",t)
+    t=re.sub(r"(?<=[0-9])[-\u2010-\u2015](?=[A-Za-z])"," ",t)
+    return re.sub(r"\b(twenty|thirty)[-\u2010-\u2015](second)\b",r"\1 \2",t,flags=re.I)
 def ssml(paras):
     body='<break time="700ms"/>'.join(pronounce(dehyphen(html.escape(p,quote=False))) for p in paras)
     return ('<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="en-IN">'
